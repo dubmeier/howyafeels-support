@@ -12,19 +12,23 @@
 </head>
 <body>
 <h1>How Ya Feels? Privacy Policy</h1>
-<p class="muted">Effective date: December 5, 2026. Published by TXNMST LLC.</p>
+<p class="muted">Effective date: December 6, 2026. Published by TXNMST LLC.</p>
 
 <p>How Ya Feels? helps you notice how weather changes, such as barometric pressure, relate to how you feel. We built it so your health information stays on your phone.</p>
 
 <h2>What stays on your device</h2>
 <ul>
-  <li><strong>Pain logs</strong> you record (time, intensity and any notes) are stored only on your device.</li>
+  <li><strong>Pain logs</strong> you record are stored only on your device. Each log holds the time, your approximate location (rounded to about 1 km) and the weather at that moment, such as pressure, temperature and humidity.</li>
   <li><strong>Saved places</strong> (such as home and work), your settings, and the risk estimates the app calculates are stored only on your device.</li>
+  <li>Pain logs and saved places are encrypted by iOS whenever your device is locked.</li>
   <li>We do not run a server that receives this information, and we have no way to see it.</li>
 </ul>
 
+<h2>Backups</h2>
+<p>If you back up your device to iCloud or a computer, iOS includes the app's data, including pain logs, in that backup so you keep your history on a new device. Those backups are controlled by you and Apple, not by us. iCloud backups are end-to-end encrypted only if you turn on Advanced Data Protection; computer backups are encrypted only if you choose "Encrypt local backup".</p>
+
 <h2>Location</h2>
-<p>With your permission, the app uses your location while you're using it, so it can fetch weather for where you are. To do this, it sends the latitude and longitude to the Open-Meteo weather service (<a href="https://open-meteo.com/">open-meteo.com</a>). That request includes no pain logs, name or account details, and no advertising or device identifier. Open-Meteo handles requests under its own <a href="https://open-meteo.com/en/terms">terms and privacy policy</a>. To show a place name (such as "Portland, OR") and to search for cities, the app uses Apple's built-in geocoding service, which Apple handles under its own privacy policy. You can turn off location access at any time in iOS Settings and pick a city by hand instead.</p>
+<p>With your permission, the app uses your location while you're using it, so it can fetch weather for where you are. To do this, it sends an approximate latitude and longitude, rounded to about 1 km, to the Open-Meteo weather service (<a href="https://open-meteo.com/">open-meteo.com</a>). That request includes no pain logs, name or account details, and no advertising or device identifier. Open-Meteo handles requests under its own <a href="https://open-meteo.com/en/terms">terms and privacy policy</a>; its terms say its server logs, which can include the coordinates and your IP address, are deleted after 90 days. For this reason the app's App Store privacy label lists <strong>Coarse Location</strong>, used for app functionality only, not linked to you and not used for tracking. To show a place name (such as "Portland, OR") and to search for cities, the app uses Apple's built-in geocoding service, which Apple handles under its own privacy policy. You can turn off location access at any time in iOS Settings and pick a city by hand instead.</p>
 
 <h2>Notifications</h2>
 <p>If you allow notifications, the app schedules weather alerts on your device using iOS's local notifications. No push notification server is involved.</p>
@@ -38,7 +42,7 @@
 </ul>
 
 <h2>Deleting your data</h2>
-<p>Go to Settings, then Delete All My Data, to erase everything the app has stored. Deleting the app also removes all of its data from your device.</p>
+<p>Go to Settings, then Delete My Data. You can choose any of: pain logs (with your personal predictions and alerts), saved places, settings, and cached weather. Everything is selected by default, and the chosen data is removed from your device right away. Deleting the app also removes all of its data from your device. Copies in an earlier iCloud or computer backup remain until that backup is replaced or deleted.</p>
 
 <h2>Not medical advice</h2>
 <p>The app's estimates come from your own logs and public weather data. They are not a diagnosis or medical advice. Always talk to a qualified health professional about your health.</p>
