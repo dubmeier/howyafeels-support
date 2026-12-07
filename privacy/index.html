@@ -42,6 +42,7 @@
 <ul>
   <li><strong>Pain logs, daily check-ins and saved places</strong> use iOS's strongest file protection ("complete protection"). This data can't be read again until you unlock your phone.</li>
   <li><strong>Weather history</strong> uses the protection class that becomes readable after the first unlock following a restart. This lets the app add past weather while your phone is locked. It holds weather readings and rough locations, but no logs or check-in answers.</li>
+  <li><strong>Your pattern summary</strong> (the numbers the app's model learned, for <a href="#background">background refresh</a>) uses the same class as weather history, so heads-ups can be worked out while your phone is locked. It holds no logs or check-in answers.</li>
   <li><strong>Check-ins answered from the lock screen</strong> can't go into the protected check-in file while your phone is locked. Each answer waits in a small separate file until you next unlock. Then it joins the rest, and the small file is deleted.
     <ul>
       <li>That file holds only the day and your answer (good, mild or bad).</li>
@@ -54,7 +55,7 @@
 </ul>
 
 <h2 id="backups">Backups</h2>
-<p>If you back up your device to iCloud or a computer, iOS includes the app's data in that backup, so you keep your history on a new device. That covers pain logs, check-ins, weather history and saved places.</p>
+<p>If you back up your device to iCloud or a computer, iOS includes the app's data in that backup, so you keep your history on a new device. That covers pain logs, check-ins, weather history, saved places and your pattern summary.</p>
 <p>You can turn this off in the app: Settings, then <strong>Include my logs in iPhone backups</strong> (on by default). With it off, those files stay only on this phone: if you lose or replace the phone, your history doesn't come with you. Check-in answers waiting from the lock screen are never backed up.</p>
 <p>Backups are controlled by you and Apple, not by us. iCloud backups are end-to-end encrypted only if you turn on Advanced Data Protection. Computer backups are encrypted only if you choose "Encrypt local backup".</p>
 <p>Apple's backup encryption protects some keys with public-key cryptography, the kind a future large quantum computer might be able to break (see <a href="https://support.apple.com/guide/security/welcome/web">Apple Platform Security</a>). For the strongest protection of your logs, turn the backup setting off.</p>
@@ -83,7 +84,18 @@
 <p>A heads-up on the lock screen shows the time and the weather in plain words, and never a health condition. If you hide notification previews, it shows only "Weather heads-up".</p>
 <p>You can answer the check-in from the notification. The answer is stored only on your device (see <a href="#encryption">Encryption</a>).</p>
 
-<!-- Later releases add sections here, above "What we don't do" (for example, background weather refresh). -->
+<h2 id="background">Background refresh</h2>
+<p>So heads-ups can arrive when the app is closed, iOS may wake How Ya Feels now and then (usually a few times a day, as iOS decides) to check the forecast for your heads-up place: your Home or Work place, as set in Default Location, or the rough area where you last opened the app.</p>
+<ul>
+  <li>It sends only that place's rounded coordinates (about 1 km) to Open-Meteo, the same request the app makes when it's open. It appears in <a href="#what-left">What left your phone</a> like any other request.</li>
+  <li>It doesn't use your location in the background, and the app doesn't ask for "Always" location access.</li>
+  <li>To work out heads-ups while your phone is locked, the app keeps a summary of your personal weather pattern: the numbers its model learned, never your logs or check-in answers. This file uses the same protection as weather history (readable after the first unlock following a restart) and follows the backup setting. It is deleted when you delete your pain logs.</li>
+  <li>The app also remembers the heads-up place's rounded coordinates and when it last scheduled heads-ups, so it doesn't send two too close together. These are cleared with your saved places and pain logs.</li>
+  <li>Background refresh never reads or writes your pain logs or check-ins.</li>
+</ul>
+<p>You can turn it off in iOS Settings, then General, then Background App Refresh. Heads-ups then update only when you open the app.</p>
+
+<!-- Later releases add sections here, above "What we don't do". -->
 
 <!-- A "Sharing" section for share cards goes here, above "What we don't do". -->
 
