@@ -40,7 +40,7 @@
 <h2 id="encryption">Encryption</h2>
 <p>Everything the app keeps is stored on this phone and protected by iOS file encryption (AES-256), using the strongest protection class that still lets the app work.</p>
 <ul>
-  <li><strong>Pain logs, daily check-ins and saved places</strong> use iOS's strongest file protection ("complete protection"). This data can't be read again until you unlock your phone.</li>
+  <li><strong>Pain logs, daily check-ins, saved places and your heads-up history</strong> use iOS's strongest file protection ("complete protection"). This data can't be read again until you unlock your phone.</li>
   <li><strong>Weather history</strong> uses the protection class that becomes readable after the first unlock following a restart. This lets the app add past weather while your phone is locked. It holds weather readings and rough locations, but no logs or check-in answers.</li>
   <li><strong>Check-ins answered from the lock screen</strong> can't go into the protected check-in file while your phone is locked. Each answer waits in a small separate file until you next unlock. Then it joins the rest, and the small file is deleted.
     <ul>
@@ -85,7 +85,17 @@
 
 <!-- Later releases add sections here, above "What we don't do" (for example, background weather refresh). -->
 
-<!-- A "Sharing" section for share cards goes here, above "What we don't do". -->
+<h2 id="sharing">Sharing cards</h2>
+<p>You can make a card to send someone: a <strong>heads-up</strong> ("Weather's turning Thursday afternoon. I might be running slow.") or a <strong>"Called it"</strong> card after a log lands in a heads-up you got ("Called it. 4 hours early.").</p>
+<ul>
+  <li>Cards are drawn on your phone. Nothing is sent unless you tap Share and pick where it goes, such as Messages. The app itself sends nothing to us or anyone else.</li>
+  <li>You see the card before it goes, and you can change the words. Unless you add them yourself, a card has no place, no health condition, no percentages and no weather readings: just a rough time (such as "Thursday afternoon") and the app's name and web address.</li>
+  <li>The card is a plain image with no location or camera information stored in it.</li>
+  <li>Once you send a card, the app you sent it through handles it under its own privacy policy.</li>
+  <li>After the app is in the App Store, the link on a card may carry a short label naming the kind of card (for example <code>ct=heads-up</code>). Apple uses it to count, in total, how many people opened the app's page from each kind of card. It never identifies you or the person you sent it to.</li>
+</ul>
+<p><strong>Heads-up history.</strong> To offer "Called it" only when it's true, the app keeps a short record of which heads-ups you actually saw and when you first saw them: on screen in the app, or as a notification. It holds only those times. It has no place, no percentages and no weather. It stays on your phone with complete file protection (see <a href="#encryption">Encryption</a>), is never sent anywhere, is kept for 60 days, and is deleted with your pain logs in Delete My Data.</p>
+
 
 <h2 id="dont">What we don't do</h2>
 <ul>
@@ -98,7 +108,7 @@
 <h2 id="deleting">Deleting your data</h2>
 <p>Go to Settings, then Delete My Data. You can choose any of these:</p>
 <ul>
-  <li><strong>Pain logs</strong>, with your check-ins (including answers still waiting from the lock screen), weather history, your personal pattern and alerts</li>
+  <li><strong>Pain logs</strong>, with your check-ins (including answers still waiting from the lock screen), weather history, your personal pattern, alerts and your heads-up history</li>
   <li><strong>Saved places</strong></li>
   <li><strong>Settings</strong></li>
   <li><strong>Cached weather</strong>, which also removes the weather history</li>
