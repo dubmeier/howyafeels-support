@@ -34,13 +34,15 @@
   <li><strong>Daily check-ins</strong> (optional: whether you felt good, mild or bad that day) are stored only on your device.</li>
   <li><strong>Weather history:</strong> to learn which weather is normal for you and which tends to come before your rough days, the app keeps the past hourly weather for where you've been (rounded to about 1 km) for up to 2 years, only on your device. It is not sent anywhere.</li>
   <li><strong>Saved places</strong> (such as home and work), your settings, and the outlook the app calculates are stored only on your device.</li>
+  <li><strong>A safety copy of your pain logs</strong> is kept in a separate folder on your device, with the same protection. If the main file is ever damaged or goes missing, the app puts your logs back from it and tells you. Delete My Data removes it with your logs.</li>
+  <li><strong>A storage diary</strong> records what happened to the app's files (for example "saved, 42 logs" or "restored from the safety copy"), so a problem can be explained. It holds counts and event names only, never what you logged or where. You can read it in Settings, it leaves your device only if you choose to share it, and Delete My Data clears it.</li>
   <li>We do not run a server that receives this information, and we have no way to see it.</li>
 </ul>
 
 <h2 id="encryption">Encryption</h2>
 <p>Everything the app keeps is stored on this phone and protected by iOS file encryption (AES-256), using the strongest protection class that still lets the app work.</p>
 <ul>
-  <li><strong>Pain logs, daily check-ins, saved places and your heads-up history</strong> use iOS's strongest file protection ("complete protection"). This data can't be read again until you unlock your phone.</li>
+  <li><strong>Pain logs, daily check-ins, saved places, your heads-up history and past calls</strong> use iOS's strongest file protection ("complete protection"). This data can't be read again until you unlock your phone.</li>
   <li><strong>Weather history</strong> uses the protection class that becomes readable after the first unlock following a restart. This lets the app add past weather while your phone is locked. It holds weather readings and rough locations, but no logs or check-in answers.</li>
   <li><strong>Your pattern summary</strong> (the numbers the app's model learned, for <a href="#background">background refresh</a>) uses the same class as weather history, so heads-ups can be worked out while your phone is locked. It holds no logs or check-in answers.</li>
   <li><strong>Check-ins answered from the lock screen</strong> can't go into the protected check-in file while your phone is locked. Each answer waits in a small separate file until you next unlock. Then it joins the rest, and the small file is deleted.
@@ -55,7 +57,7 @@
 </ul>
 
 <h2 id="backups">Backups</h2>
-<p>If you back up your device to iCloud or a computer, iOS includes the app's data in that backup, so you keep your history on a new device. That covers pain logs, check-ins, weather history, saved places and your pattern summary.</p>
+<p>If you back up your device to iCloud or a computer, iOS includes the app's data in that backup, so you keep your history on a new device. That covers pain logs, check-ins, weather history, saved places, past calls and your pattern summary.</p>
 <p>You can turn this off in the app: Settings, then <strong>Include my logs in iPhone backups</strong> (on by default). With it off, those files stay only on this phone: if you lose or replace the phone, your history doesn't come with you. Check-in answers waiting from the lock screen are never backed up.</p>
 <p>Backups are controlled by you and Apple, not by us. iCloud backups are end-to-end encrypted only if you turn on Advanced Data Protection. Computer backups are encrypted only if you choose "Encrypt local backup".</p>
 <p>Apple's backup encryption protects some keys with public-key cryptography, the kind a future large quantum computer might be able to break (see <a href="https://support.apple.com/guide/security/welcome/web">Apple Platform Security</a>). For the strongest protection of your logs, turn the backup setting off.</p>
@@ -108,6 +110,7 @@
 </ul>
 <p><strong>Monthly sky report.</strong> In the first week of a month, Home can offer a short look back at the month before, such as "November: 9 logs, 6 while the pressure was falling." It is worked out on your phone from your own logs, check-ins and the past weather already stored there, each time you open it. Nothing new is saved, apart from a note of the last month you opened or dismissed, which is deleted with your pain logs. You can turn the Home card off in Settings. If you share a report, it is a card like the ones above: you see it and can change the words first, check-ins are left off unless you switch them on, and it never shows a place.</p>
 <p><strong>Heads-up history.</strong> To offer "Called it" only when it's true, the app keeps a short record of which heads-ups you actually saw and when you first saw them: on screen in the app, or as a notification. It holds only those times. It has no place, no percentages and no weather. It stays on your phone with complete file protection (see <a href="#encryption">Encryption</a>), is never sent anywhere, is kept for 60 days, and is deleted with your pain logs in Delete My Data.</p>
+<p><strong>Past calls.</strong> So you can look back at how the app did, History lists what it expected for each past day (low, moderate or high, with the percent shown) and when it said so. You can rate each day as about right, rougher or easier. These records hold no place and no weather. They stay on your phone with complete file protection (see <a href="#encryption">Encryption</a>), follow the backup setting, are never sent anywhere, are kept for 60 days, and go to Recently Deleted with your pain logs when you delete them. Your ratings are not used to change your forecast.</p>
 
 
 <h2 id="dont">What we don't do</h2>
@@ -121,14 +124,14 @@
 <h2 id="deleting">Deleting your data</h2>
 <p>Go to Settings, then Delete My Data. You can choose any of these:</p>
 <ul>
-  <li><strong>Pain logs</strong>, with your check-ins (including answers still waiting from the lock screen), weather history, your personal pattern, alerts and your heads-up history</li>
+  <li><strong>Pain logs</strong>, with your check-ins (including answers still waiting from the lock screen), weather history, your personal pattern, alerts, your heads-up history and past calls with your ratings</li>
   <li><strong>Saved places</strong></li>
   <li><strong>Settings</strong></li>
   <li><strong>Cached weather</strong>, which also removes the weather history</li>
 </ul>
 <p>Everything is selected by default. Delete My Data also clears the "What left your phone" list.</p>
 <h3 id="recently-deleted">Recently Deleted: a 30-day safety net, for you</h3>
-<p>Your logs are hard to recreate: each one records the weather at a moment that has passed. So that a mistaken tap can't erase months of history, deleted <strong>pain logs and check-ins</strong> go to <strong>Recently Deleted</strong> (Settings, then Your Data) for 30 days, where you can restore them. Restoring keeps anything you've logged since.</p>
+<p>Your logs are hard to recreate: each one records the weather at a moment that has passed. So that a mistaken tap can't erase months of history, deleted <strong>pain logs and check-ins</strong>, with your past calls and ratings, go to <strong>Recently Deleted</strong> (Settings, then Your Data) for 30 days, where you can restore them. Restoring keeps anything you've logged since.</p>
 <ul>
   <li>We keep them only for your benefit. They stay on your phone, are never sent anywhere, and we can't see them.</li>
   <li>They keep the same protection as your other logs ("complete protection") and follow your backup setting.</li>
