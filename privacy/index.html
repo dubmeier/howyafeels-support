@@ -21,7 +21,7 @@
   <li>No account. No sign-in, email or name.</li>
   <li>Your logs and check-ins never leave this phone. We run no server that could receive them.</li>
   <li>The only thing sent out is your rough area (about 1 km) to the Open-Meteo weather service, plus Apple's own lookup for place names.</li>
-  <li>No ads, no analytics, no third-party SDKs, no tracking.</li>
+  <li>No ads, no third-party SDKs, no tracking. Optional weekly totals, off unless you turn them on (see <a href="#weekly-totals">Weekly totals</a>).</li>
   <li>Delete anything, any time: Settings, then Delete My Data. Deleted logs wait 30 days on your phone in case you change your mind, unless you erase them right away.</li>
 </ul>
 </div>
@@ -74,6 +74,7 @@
 <ul>
   <li><strong>Weather requests to Open-Meteo:</strong> the time, the kind of request and the rounded location that was sent.</li>
   <li><strong>Place-name lookups with Apple:</strong> the time only.</li>
+  <li><strong>Weekly totals</strong>, if you turned them on: the time and where they went. Every answer that was sent is listed under <strong>Sent totals</strong> (see <a href="#weekly-totals">Weekly totals</a>).</li>
 </ul>
 <p>The list is kept in the app's memory only. It is never saved to a file and never includes your IP address or any device identifier. It is gone when the app closes or when you use Delete My Data.</p>
 
@@ -113,6 +114,22 @@
 <p><strong>Heads-up history.</strong> To offer "Called it" only when it's true, the app keeps a short record of which heads-ups you actually saw and when you first saw them: on screen in the app, or as a notification. It holds only those times. It has no place, no percentages and no weather. It stays on your phone with complete file protection (see <a href="#encryption">Encryption</a>), is never sent anywhere, is kept for 60 days, and is deleted with your pain logs in Delete My Data.</p>
 <p><strong>Past calls.</strong> So you can look back at how the app did, History lists what it expected for each past day (low, moderate or high, with the percent shown) and when it said so. You can rate each day as about right, rougher or easier. These records hold no place and no weather. They stay on your phone with complete file protection (see <a href="#encryption">Encryption</a>), follow the backup setting, are never sent anywhere, are kept for 60 days, and go to Recently Deleted with your pain logs when you delete them. Your ratings are not used to change your forecast.</p>
 
+<h2 id="weekly-totals">Weekly totals (only if you turn them on)</h2>
+<p>To see whether the app actually helps, you can choose to send a few yes-or-no answers once a week. It is <strong>off unless you turn it on</strong>: from a one-time card on Home (or, in test builds, the last setup screen) or in Settings, under Share weekly totals. Saying no changes nothing else in the app, and you can turn it off at any time.</p>
+<p>Once a week, for the week just finished, the app sends one short report. It holds only:</p>
+<ul>
+  <li>The week (such as 2027-W03), how many whole weeks since you installed (up to "13 or more"), the kind of build (test or App Store), the app's version (such as 1.4) and the iOS version (such as 26).</li>
+  <li>How many days you opened the app, in a range (0, 1, 2 to 3, or 4 or more).</li>
+  <li>Yes or no: you saw a heads-up; you opened one; you started sharing each kind of card; notifications were on; the app checked the sky in the background.</li>
+  <li>Yes or no: you logged that week; you have 5 or more logs; both of those; a log landed in a heads-up; you rated a past day about right; you rated one rougher or easier.</li>
+  <li>Only for people who turned it on the day they installed, and only in the week it happens: whether you opened the app 1, 7 and 30 days after installing, logged within a day, and reached 5 logs within two weeks.</li>
+</ul>
+<p>When you turn it on, the app also sends one note that it was turned on, with the week, build, versions and where you turned it on.</p>
+<p><strong>What it never holds:</strong> your logs or check-in answers, how much anything hurt, any place or location, any name, account, device or advertising identifier, or anything you typed. There is no ID of any kind, so reports from the same phone can't be linked to each other.</p>
+<p><strong>Shuffled on purpose.</strong> In App Store builds, the answers about logging, logs so far, "Called it" and ratings are randomly flipped on your phone before they leave: each one is the real answer three times in four, and a coin toss otherwise. So no single report can be trusted about you, while the totals over many people still come out right. Test builds send the answers as they are, because the testing group is too small for shuffling to work.</p>
+<p><strong>Where it goes and what we keep.</strong> Reports travel over HTTPS (TLS 1.3, with post-quantum key exchange on iOS 26 and later) to our own server on Amazon Web Services in the US. It checks each report, adds it to running totals and discards it. We never store the report itself and never store your IP address. Its server logs hold counts only and are kept for 7 days. The totals are kept for 25 months, then deleted. Amazon handles the traffic under its data processing terms; we use no analytics company.</p>
+<p><strong>On your phone.</strong> While it's on, the app notes which days you opened it and a few of the yes-or-no facts above that it can't work out later (for example, that you opened a heads-up). These notes hold no logs and are kept for 6 weeks (plus your first month, for the day-30 answer). Reports waiting to be sent (at most 4, for at most 14 days, already shuffled) and the last 8 reports sent are kept with complete file protection, so you can read every one in Settings, then Privacy, under Sent totals. Turning Weekly totals off deletes all of this at once, and so does Delete My Data.</p>
+<p>Apple lets apps leave optional, opt-in product-improvement data like this off the App Store privacy label, as long as it isn't linked to you. We do. This section is where it is described in full.</p>
 
 <h2 id="dont">What we don't do</h2>
 <ul>
@@ -130,7 +147,7 @@
   <li><strong>Settings</strong></li>
   <li><strong>Cached weather</strong>, which also removes the weather history</li>
 </ul>
-<p>Everything is selected by default. Delete My Data also clears the "What left your phone" list.</p>
+<p>Everything is selected by default. Delete My Data also clears the "What left your phone" list, and the Weekly totals notes, queue and Sent totals list. Deleting your settings also turns Weekly totals off.</p>
 <h3 id="recently-deleted">Recently Deleted: a 30-day safety net, for you</h3>
 <p>Your logs are hard to recreate: each one records the weather at a moment that has passed. So that a mistaken tap can't erase months of history, deleted <strong>pain logs and check-ins</strong>, with your past calls and ratings, go to <strong>Recently Deleted</strong> (Settings, then Your Data) for 30 days, where you can restore them. Restoring keeps anything you've logged since.</p>
 <ul>
