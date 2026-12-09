@@ -30,11 +30,11 @@
 
 <h2 id="on-device">What stays on your device</h2>
 <ul>
-  <li><strong>Pain logs</strong> you record are stored only on your device. Each log holds the time, your approximate location (rounded to about 1 km) and the weather at that moment, such as pressure, temperature and humidity.</li>
+  <li><strong>Pain logs</strong> you record are stored only on your device. Each log holds the time, your approximate location (rounded to about 1 km) and the weather at that moment, such as pressure, temperature and humidity. When you log while looking at a place more than 25 km from where your phone is, the app asks which place the log is for. If you pick that other place, the log holds its location and weather, notes that you chose it, and keeps no record of where your phone was.</li>
   <li><strong>Daily check-ins</strong> (optional: whether you felt good, mild or bad that day) are stored only on your device.</li>
   <li><strong>Weather history:</strong> to learn which weather is normal for you and which tends to come before your rough days, the app keeps the past hourly weather for where you've been (rounded to about 1 km) for up to 2 years, only on your device. It is not sent anywhere.</li>
   <li><strong>Saved places</strong> (such as home and work), your settings, and the outlook the app calculates are stored only on your device.</li>
-  <li><strong>A safety copy of your pain logs and check-ins</strong> is kept in a separate folder on your device, with the same protection. If the main file is ever damaged or goes missing, the app puts your logs and check-ins back from it and tells you. Delete My Data removes it with your logs.</li>
+  <li><strong>A safety copy of your pain logs</strong> is kept in a separate folder on your device, with the same protection. If the main file is ever damaged or goes missing, the app puts your logs back from it and tells you. Delete My Data removes it with your logs.</li>
   <li><strong>A storage diary</strong> records what happened to the app's files (for example "saved, 42 logs" or "restored from the safety copy"), so a problem can be explained. It holds counts and event names only, never what you logged or where. You can read it in Settings, it leaves your device only if you choose to share it, and Delete My Data clears it.</li>
   <li>We do not run a server that receives this information, and we have no way to see it.</li>
 </ul>
@@ -64,7 +64,6 @@
 
 <h2 id="location">Location</h2>
 <p>With your permission, the app uses your location while you're using it, so it can fetch weather for where you are. To do this, it sends an approximate latitude and longitude, rounded to about 1 km, to the Open-Meteo weather service (<a href="https://open-meteo.com/">open-meteo.com</a>). That request includes no pain logs, name or account details, and no advertising or device identifier.</p>
-<p>If you log while offline, the log is saved with its time and rounded place, and its weather is filled in later: the next time you're online, the app asks Open-Meteo for that place's recent past hours. That request carries the same rounded coordinates and nothing about the log itself.</p>
 <p>Open-Meteo handles requests under its own <a href="https://open-meteo.com/en/terms">terms and privacy policy</a>. Its terms say its server logs, which can include the coordinates and your IP address, are deleted after 90 days. For this reason the app's App Store privacy label lists <strong>Coarse Location</strong>, used for app functionality only, not linked to you and not used for tracking.</p>
 <p>To show a place name (such as "Portland, OR") and to search for cities, the app uses Apple's built-in geocoding service, which Apple handles under its own privacy policy.</p>
 <p>You can turn off location access at any time in iOS Settings and pick a city by hand instead.</p>
