@@ -19,9 +19,9 @@
 <h2 id="short-version">The short version</h2>
 <ul>
   <li>No account. No sign-in, email or name.</li>
-  <li>Your logs and check-ins never leave this phone. We run no server that could receive them.</li>
-  <li>The only thing sent out is your rough area (about 1 km) to the Open-Meteo weather service, plus Apple's own lookup for place names.</li>
-  <li>No ads, no third-party SDKs, no tracking. Optional weekly totals, off unless you turn them on (see <a href="#weekly-totals">Weekly totals</a>).</li>
+  <li>Your logs and check-ins never leave this phone. No server of ours could receive them.</li>
+  <li>What the app sends out: your rough area (about 1 km) to the Open-Meteo weather service, and Apple's own lookup for place names. Later, and only if you turn it on, a few weekly yes-or-no totals.</li>
+  <li>No ads, no third-party SDKs, no tracking. Weekly totals is coming in a later update, and it will be off unless you turn it on (see <a href="#weekly-totals">Weekly totals</a>).</li>
   <li>Delete anything, any time: Settings, then Delete My Data. Deleted logs wait 30 days on your phone in case you change your mind, unless you erase them right away.</li>
 </ul>
 </div>
@@ -115,6 +115,7 @@
 <p><strong>Past calls.</strong> So you can look back at how the app did, History lists what it expected for each past day (low, moderate or high, with the percent shown) and when it said so. You can rate each day as about right, rougher or easier. These records hold no place and no weather. They stay on your phone with complete file protection (see <a href="#encryption">Encryption</a>), follow the backup setting, are never sent anywhere, are kept for 60 days, and go to Recently Deleted with your pain logs when you delete them. Your ratings are not used to change your forecast.</p>
 
 <h2 id="weekly-totals">Weekly totals (only if you turn them on)</h2>
+<p><strong>Coming in a later update.</strong> Until it arrives, the app doesn't offer it and sends none of this. When it does, it starts off. This section describes it now so the App Store privacy label and this policy match from the first version.</p>
 <p>To see whether the app actually helps, you can choose to send a few yes-or-no answers once a week. It is <strong>off unless you turn it on</strong>: from a one-time card on Home (or, in test builds, the last setup screen) or in Settings, under Share weekly totals. Saying no changes nothing else in the app, and you can turn it off at any time.</p>
 <p>Once a week, for the week just finished, the app sends one short report. It holds only:</p>
 <ul>
@@ -127,14 +128,14 @@
 <p>When you turn it on, the app also sends one note that it was turned on, with the week, build, versions and where you turned it on.</p>
 <p><strong>What it never holds:</strong> your logs or check-in answers, how much anything hurt, any place or location, any name, account, device or advertising identifier, or anything you typed. There is no ID of any kind, so reports from the same phone can't be linked to each other.</p>
 <p><strong>Shuffled on purpose.</strong> In App Store builds, the answers about logging, logs so far, "Called it", ratings, and sharing a "Called it" card or sky report are randomly flipped on your phone before they leave: each one is the real answer three times in four, and a coin toss otherwise. So no single report can be trusted about you, while the totals over many people still come out right. Test builds send the answers as they are, because the testing group is too small for shuffling to work.</p>
-<p><strong>Where it goes and what we keep.</strong> Reports travel over HTTPS (TLS 1.3, with post-quantum key exchange on iOS 26 and later) to our own server on Amazon Web Services in the US. It checks each report, adds it to running totals and discards it. We never store the report itself and never store your IP address. Its server logs hold counts only and are kept for 7 days. The totals are kept for 25 months, then deleted. Amazon handles the traffic under its data processing terms; we use no analytics company.</p>
+<p><strong>Where it goes and what we keep.</strong> Reports travel over HTTPS (TLS 1.3, with post-quantum key exchange on iOS 26 and later) to our own server on Amazon Web Services in the US. It checks each report, adds it to running totals and discards it. We never store the report itself and never store your IP address. Its server logs hold counts only and are kept for 7 days. The totals are kept for 25 months, then deleted. Amazon handles the traffic under its data processing terms; we use no third-party analytics company.</p>
 <p><strong>On your phone.</strong> While it's on, the app notes which days you opened it and a few of the yes-or-no facts above that it can't work out later (for example, that you opened a heads-up). These notes hold no logs and are kept for 6 weeks (plus your first month, for the day-30 answer). Reports waiting to be sent (at most 4, for at most 14 days, already shuffled) and the last 8 reports sent are kept with complete file protection, so you can read every one in Settings, then Privacy, under Sent totals. Turning Weekly totals off deletes all of this at once, and so does Delete My Data.</p>
 <p><strong>On the App Store privacy label.</strong> Some of these answers are about your aches, even shuffled, so we count them as health data. The App Store privacy label lists Coarse Location, Health and Product Interaction, not linked to you and not used for tracking. Health and Product Interaction are there only because of Weekly totals, and only collected if you turn it on. People in Washington, Nevada and elsewhere can read more in our <a href="consumer-health-data.html">Consumer Health Data Privacy Policy</a>.</p>
 
 <h2 id="dont">What we don't do</h2>
 <ul>
   <li>No accounts, sign-in, email or name.</li>
-  <li>No advertising, analytics or tracking SDKs, and no tracking across other apps or websites.</li>
+  <li>No advertising SDKs, no third-party analytics and no tracking SDKs, and no tracking across other apps or websites. Our own optional <a href="#weekly-totals">Weekly totals</a> is the only measurement, and it runs on our own server.</li>
   <li>We do not sell or share your data.</li>
   <li>The app does not read from or write to Apple Health.</li>
 </ul>
