@@ -34,6 +34,7 @@
   <li><strong>Daily check-ins</strong> (optional: whether you felt good, mild or bad that day) are stored only on your device.</li>
   <li><strong>Your conditions</strong> (optional: what the weather tends to set off for you, such as joint pain, migraines or sinus pressure), picked during setup or in Settings, then My Conditions, are stored only on your device. If you pick "Something else", you can type a name for it (up to 40 characters); that name is stored with them and is deleted if you unpick "Something else". You can change or clear all of this there at any time. If you pick none, nothing is stored. <strong>Why we ask:</strong> your picks set where your own forecast starts (for example, people with joint pain tend to notice cold, damp weather and falling pressure, and people with migraines tend to notice warmth and quick pressure drops), until your own logs take over. That happens on your phone. If you turn on <a href="#weekly-totals">Weekly totals</a>, a yes or no for each is included, with no ID.</li>
   <li><strong>Weather history:</strong> to learn which weather is normal for you and which tends to come before your rough days, the app keeps the past hourly weather for where you've been (rounded to about 1 km) for up to 2 years, only on your device. It is not sent anywhere.</li>
+  <li><strong>Last forecast:</strong> so Home and Forecast still have something to show when the weather service can't be reached, the app keeps the most recent forecast for up to 3 recent places (rounded to about 1 km), only on your device. It is shown with its age, is not used after 3 days, and is replaced each time a new forecast arrives. It is not sent anywhere.</li>
   <li><strong>Saved places</strong> (such as home and work), your settings, and the outlook the app calculates are stored only on your device.</li>
   <li><strong>A safety copy of your pain logs and check-ins</strong> is kept in a separate folder on your device, with the same protection. If the main file is ever damaged or goes missing, the app puts your logs and check-ins back from it and tells you. Delete My Data removes it with your logs.</li>
   <li><strong>A storage diary</strong> records what happened to the app's files (for example "saved, 42 logs" or "restored from the safety copy"), so a problem can be explained. It holds counts and event names only, never what you logged or where. You can read it in Settings, it leaves your device only if you choose to share it, and Delete My Data clears it.</li>
@@ -45,6 +46,7 @@
 <ul>
   <li><strong>Pain logs, daily check-ins, your conditions, saved places, your heads-up history and past calls</strong> use iOS's strongest file protection ("complete protection"). This data can't be read again until you unlock your phone.</li>
   <li><strong>Weather history</strong> uses the protection class that becomes readable after the first unlock following a restart. This lets the app add past weather while your phone is locked. It holds weather readings and rough locations, but no logs or check-in answers.</li>
+  <li><strong>The last forecast</strong> uses the same class as weather history, so a background refresh can save it while your phone is locked. It sits with the app's temporary files, so it is never included in backups, and iOS may remove it when storage runs low. It holds a forecast and a rough location, but no logs or check-in answers.</li>
   <li><strong>Your pattern summary</strong> (the numbers the app's model learned, for <a href="#background">background refresh</a>) uses the same class as weather history, so heads-ups can be worked out while your phone is locked. It holds no logs or check-in answers.</li>
   <li><strong>Check-ins answered from the lock screen</strong> can't go into the protected check-in file while your phone is locked. Each answer waits in a small separate file until you next unlock. Then it joins the rest, and the small file is deleted.
     <ul>
@@ -155,7 +157,7 @@
   <li><strong>Pain logs</strong>, with your check-ins (including answers still waiting from the lock screen), your conditions, weather history, your personal pattern, alerts, your heads-up history and past calls with your ratings</li>
   <li><strong>Saved places</strong></li>
   <li><strong>Settings</strong></li>
-  <li><strong>Cached weather</strong>, which also removes the weather history</li>
+  <li><strong>Cached weather</strong>, which also removes the weather history and the last forecast</li>
 </ul>
 <p>Everything is selected by default. Delete My Data also clears the "What left your phone" list, and the Weekly totals notes, queue and Sent totals list. Deleting your settings also turns Weekly totals off.</p>
 <h3 id="recently-deleted">Recently Deleted: a 30-day safety net, for you</h3>
