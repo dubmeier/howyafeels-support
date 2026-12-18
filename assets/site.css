@@ -115,8 +115,7 @@ footer {
 footer .horizon {
   position: relative;
   height: 3px;
-  border-radius: 2px;
-  background: var(--steel);
+  background: var(--steel);  /* square-cut, like the logo's horizon */
   margin: 0 auto 1rem;
   width: 120px;
 }
