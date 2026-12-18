@@ -22,7 +22,7 @@
 <h2 id="short-version">The short version</h2>
 <ul>
   <li>No account. No sign-in, email or name.</li>
-  <li>Your logs and check-ins themselves never leave this phone. No server of ours could receive them. The conditions you pick stay here too, except as a yes or no in Weekly totals, and only if you turn that on. Each report goes with no ID, and we keep only totals across everyone.</li>
+  <li>Your logs and check-ins themselves never leave this phone. No server of ours could receive them. The conditions you pick stay here too, except as a yes or no in Weekly totals, and only if you turn that on. Each report goes with no ID, and we keep only totals across everyone. The one exception is for beta testers: in a TestFlight test build, you can choose to send us a copy of all of it, encrypted, one file at a time (see <a href="#beta">Beta testers</a>).</li>
   <li>What the app sends out: your rough area (about 1 km) to the Open-Meteo weather service, and Apple's own lookup for place names. Later, and only if you turn it on, a few weekly yes-or-no totals.</li>
   <li>No ads, no third-party SDKs, no tracking. Weekly totals is coming in a later update, and it will be off unless you turn it on (see <a href="#weekly-totals">Weekly totals</a>).</li>
   <li>Delete anything, any time: Settings, then Delete My Data. Deleted logs wait 30 days on your phone in case you change your mind, unless you erase them right away.</li>
@@ -93,6 +93,7 @@
 <p>If you allow notifications, the app schedules weather heads-ups and the optional daily check-in reminder on your device, using iOS's local notifications. No push notification server is involved.</p>
 <p>A heads-up on the lock screen shows the time and the weather in plain words, and never a health condition. If you hide notification previews, it shows only "Weather heads-up".</p>
 <p>You can answer the check-in from the notification. The answer is stored only on your device (see <a href="#encryption">Encryption</a>).</p>
+<p><strong>Spot checks.</strong> With the daily check-in off, the app still asks the same one-tap question on about 3 random days a week, so the forecast can be checked against ordinary days, not only the ones you chose to log. The days are picked on your phone from a random number made when you first use it, which never leaves the phone. Turn spot checks off in Settings, under Daily Check-in.</p>
 
 <h2 id="background">Background refresh</h2>
 <p>So heads-ups can arrive when the app is closed, iOS may wake How Ya Feels now and then (usually a few times a day, as iOS decides) to check the forecast for your heads-up place: your Home or Work place, as set in Default Location, or the rough area where you last opened the app.</p>
@@ -145,6 +146,23 @@
 <p><strong>Where it goes and what we keep.</strong> Reports travel over HTTPS (TLS 1.3, with post-quantum key exchange on iOS 26 and later) to our own server on Amazon Web Services in the US. It checks each report, adds it to running totals and discards it. We never store the report itself and never store your IP address. Its server logs hold counts only and are kept for 7 days. The totals are kept for 25 months, then deleted. Amazon handles the traffic under its data processing terms; we use no third-party analytics company.</p>
 <p><strong>On your phone.</strong> While it's on, the app notes which days you opened it and a few of the yes-or-no facts above that it can't work out later (for example, that you opened a heads-up). These notes hold no logs and are kept for 6 weeks (plus your first month, for the day-30 answer). Reports waiting to be sent (at most 4, for at most 14 days) and the last 8 reports sent are kept with complete file protection, so you can read every one in Settings, then Privacy, under Sent totals. The phone also keeps the list of "Something else" names it has already sent, so none goes twice (protected, never backed up). Turning Weekly totals off deletes all of this at once, and so does Delete My Data.</p>
 <p><strong>On the App Store privacy label.</strong> The answers about logging, ratings and your conditions, and the "Something else" name, are declared as Health data, and the other answers as Product Interaction. All are used for Analytics only and are not linked to you. They are there only because of Weekly totals, and only collected if you turn it on. People in Washington, Nevada and elsewhere can read more in our <a href="consumer-health-data.html">Consumer Health Data Privacy Policy</a>. This section is where all of it is described in full.</p>
+
+<h2 id="beta">Beta testers: sending us your data (test builds only)</h2>
+<p>This applies only to test builds of the app installed through Apple's TestFlight, never to the App Store app. It isn't offered where the App Store region is in the European Economic Area, the UK or Switzerland, and it isn't for people who live in Washington State or Nevada or who are under 18. Testers confirm this before they can turn it on.</p>
+<p><strong>What it's for.</strong> To check how well the forecast works for real people and to tune it. We use the data only to improve the app's forecast. It is never sold, never used for advertising, never combined with data from anywhere else and never shared outside TXNMST LLC. This is product improvement, not a medical study. Testers aren't paid or rewarded.</p>
+<p><strong>Turning it on.</strong> It's off unless you choose it in Settings, under "Beta: help tune the forecast". A screen explains what is sent and asks for your consent. Nothing is ever sent automatically.</p>
+<p><strong>What a file holds.</strong> Each time you tap Send my data, the app makes one file with everything it keeps about your pain and the weather:</p>
+<ul>
+  <li>your pain logs: the time, the weather then, the place rounded to about 10 km, and the phone barometer's readings</li>
+  <li>your check-ins, and Past Calls with your ratings</li>
+  <li>the conditions you picked and the stored weather hours (without places)</li>
+  <li>the days you used the app, and the forecast model's settings</li>
+  <li>the app version, your time zone, and a random tester ID made when you opted in</li>
+</ul>
+<p>It holds no name, email, contact details, exact location or advertising identifier.</p>
+<p><strong>How it travels.</strong> The file is encrypted on your phone so that only our team can open it. The encryption combines the classic X25519 method with ML-KEM-768, designed to resist future quantum computers (HPKE with X-Wing, from Apple's CryptoKit). You choose how to send it (Mail, AirDrop and so on). The service you use can see that you sent a file, and to whom, but not what's in it. If you send it from your email address, we will know the file is yours.</p>
+<p><strong>What we keep and for how long.</strong> We keep the files and the data in them encrypted, use them only for the purpose above, and delete them when the beta ends, or sooner if you ask.</p>
+<p><strong>Stopping.</strong> Tap Stop sharing in Settings at any time. It forgets your tester ID, and nothing more can be sent unless you opt in again. To have files you already sent deleted, email us at the address below.</p>
 
 <h2 id="dont">What we don't do</h2>
 <ul>
