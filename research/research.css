@@ -1,0 +1,44 @@
+/* Research pages (unlinked, noindex). Builds on ../assets/site.css. */
+main.wide { max-width: 1120px; }
+.draft { font-size: 0.9rem; margin: 0; }
+h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.08; max-width: 26ch; }
+.lede { max-width: 68ch; font-size: 1.05rem; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem; margin: 1.5rem 0; }
+.stat { background: var(--panel); border: 1px solid var(--rule); border-radius: 14px; padding: 0.9rem 1rem; }
+.stat b { display: block; font-family: "Source Sans 3", -apple-system, sans-serif; font-weight: 900; font-size: 2.2rem; line-height: 1; color: var(--link); }
+.stat span { display: block; margin-top: 0.35rem; color: var(--muted); font-size: 0.92rem; line-height: 1.35; }
+
+.legend { color: var(--muted); font-size: 0.9rem; }
+.legend .k { display: inline-block; width: 0.9em; height: 0.9em; border-radius: 2px; vertical-align: -0.1em; margin: 0 0.3em 0 0.9em; }
+.legend .k:first-child { margin-left: 0; }
+.bars { display: grid; gap: 0.55rem; margin: 0.75rem 0 1.5rem; }
+.bar { display: grid; grid-template-columns: 11rem minmax(0, 1fr) 9.5rem; gap: 0.75rem; align-items: center; }
+.bar .bl { font-weight: 600; }
+.bar .bv { color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.bar svg.track { width: 100%; height: 22px; display: block; }
+.pp { fill: var(--rule); background: var(--rule); }
+.bb { fill: var(--orange); background: var(--orange); }
+.aa { fill: var(--coral); background: var(--coral); }
+@media (prefers-color-scheme: dark) { .aa { fill: var(--gold); background: var(--gold); } }
+@media (max-width: 640px) {
+  .bar { grid-template-columns: minmax(0, 1fr); gap: 0.2rem; }
+}
+
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0.75rem 0; }
+table { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 0.93rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem; border-bottom: 1px solid var(--rule); }
+thead th { font-size: 0.82rem; color: var(--muted); font-weight: 600; border-bottom: 2px solid var(--ink); }
+tbody th { font-weight: 700; white-space: nowrap; }
+td small { display: block; color: var(--muted); font-size: 0.8rem; }
+tfoot th, tfoot td { font-weight: 700; border-top: 2px solid var(--ink); }
+tfoot td[colspan] { font-weight: 400; color: var(--muted); font-size: 0.85rem; }
+.na { color: var(--muted); font-style: italic; }
+.note { color: var(--muted); font-size: 0.88rem; }
+
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 1.5rem; }
+.recs li, .notes dd { margin-bottom: 0.6rem; }
+.notes dt { font-weight: 700; margin-top: 0.8rem; }
+.notes dd { margin-left: 0; color: var(--muted); }
+.sources { font-size: 0.88rem; columns: 2 320px; column-gap: 2rem; }
+.sources li { break-inside: avoid; margin-bottom: 0.3rem; }
