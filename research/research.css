@@ -42,3 +42,21 @@ tfoot td[colspan] { font-weight: 400; color: var(--muted); font-size: 0.85rem; }
 .notes dd { margin-left: 0; color: var(--muted); }
 .sources { font-size: 0.88rem; columns: 2 320px; column-gap: 2rem; }
 .sources li { break-inside: avoid; margin-bottom: 0.3rem; }
+
+/* Influencer research page */
+.toc { columns: 2 260px; padding-left: 1.2rem; }
+.toc li { margin-bottom: 0.3rem; }
+table.infl { min-width: 900px; }
+table.infl th small, table.infl td small { display: block; color: var(--muted); font-weight: 400; font-size: 0.8rem; white-space: normal; }
+table.infl tbody th { white-space: normal; min-width: 11rem; }
+.num { text-align: right; white-space: nowrap; }
+.plats { list-style: none; margin: 0; padding: 0; font-size: 0.85rem; }
+.plats li { margin-bottom: 0.15rem; }
+.plats .asof, .plats .src { color: var(--muted); font-size: 0.78rem; }
+.conf, .pill { display: inline-block; border-radius: 999px; padding: 0.05rem 0.55rem; font-size: 0.78rem; font-weight: 700; border: 1px solid var(--rule); }
+.conf.high, .pill.ok { color: var(--ink); background: var(--panel); }
+.conf.medium { color: var(--link); }
+.conf.low, .pill.part { color: var(--ink); border: 2px solid var(--coral); }
+section { margin-top: 2.5rem; }
+details.method { color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 1rem; }
+details.method summary { cursor: pointer; }
