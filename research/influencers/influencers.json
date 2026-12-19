@@ -5,7 +5,7 @@
   {
    "condition": "Joints & arthritis",
    "searched": "2026-12-19",
-   "notes": "16 individuals found, not 20; the web-search quota ran out before the list could be filled. The largest audiences belong to physical therapists and pain clinicians for whom joint pain is a major recurring theme (Motivational Doc, Bob & Brad, Ben Patrick, Doctor Jo), not arthritis-only creators. The most squarely arthritis-focused large account is Dr. Alyssa Kuhn. Patient advocates (RA, PsA, AS) have small audiences, mostly under 100K. Counts come from Social Blade, vidIQ, nexlev and creatordb on 2026-12 where possible, otherwise from Feedspot lists or bio pages, with as_of noted. Instagram and Facebook counts are missing for many people because those sites block fetching. Lupus TikTok creators and Toni Braxton were left out: their content is not joint-focused, and Braxton's campaign is about lupus nephritis. A podcast entry with 0 followers means downloads are not public. A url of null means the profile URL was not verified.",
+   "notes": "16 individuals found, not 20; the web-search quota ran out before the list could be filled. The largest audiences belong to physical therapists and pain clinicians for whom joint pain is a major recurring theme (Motivational Doc, Bob & Brad, Ben Patrick, Doctor Jo), not arthritis-only creators. The most squarely arthritis-focused large account is Dr. Alyssa Kuhn. Patient advocates (RA, PsA, AS) have small audiences, mostly under 100K. Counts come from Social Blade, vidIQ, nexlev and creatordb on 2026-12 where possible, otherwise from Feedspot lists or bio pages, with as_of noted. Instagram and Facebook counts are missing for many people because those sites block fetching. Lupus TikTok creators and Toni Braxton were left out: their content is not joint-focused, and Braxton's campaign is about lupus nephritis. A podcast entry with 0 followers means downloads are not public. A url of null means the profile URL was not verified. Pass 2 (2026-12-19): Pass 2 checked Feedspot's arthritis YouTube list (mostly organisations: Arthritis Society 42.2K, Arthritis Research UK 39.5K, CreakyJoints 24.2K) and its chronic-illness YouTube list. It found only one new individual (Samantha Wayne, lupus) before the shared WebFetch budget ran out. Still missing: a rheumatologist TikToker with about 78K followers in 2022 (Healio, 2022-09-08; name not retrieved) and RA/PsA/AS TikTok and Instagram patient creators, which need HypeAuditor/Modash category pages in a later pass.",
    "people": [
     {
      "rank": 1,
@@ -387,7 +387,27 @@
      "note": "Instagram, Facebook and X counts come from Feedspot's listing for her blog."
     },
     {
-     "rank": 14,
+     "name": "Samantha Wayne (Live Hope Lupus)",
+     "kind": "patient advocate",
+     "focus": "YouTube channel about living with lupus, including joint pain and flares",
+     "country": "unknown",
+     "platforms": [
+      {
+       "platform": "YouTube",
+       "handle": "Live Hope Lupus",
+       "url": "https://www.youtube.com/channel/UCuCpqMMhNUhk9yTTF1guDsQ",
+       "followers": 29800,
+       "as_of": "2026-12",
+       "source_url": "https://videos.feedspot.com/chronic_illness_youtube_channels/"
+      }
+     ],
+     "total_reach": 29800,
+     "confidence": "low",
+     "note": "Lupus-focused, and how central joints are to the content was not verified. Other platforms not checked.",
+     "rank": 14
+    },
+    {
+     "rank": 15,
      "name": "Dr. Clifford Stermer",
      "kind": "clinician",
      "focus": "Rheumatologist on TikTok",
@@ -406,7 +426,7 @@
      "confidence": "high"
     },
     {
-     "rank": 15,
+     "rank": 16,
      "name": "Dr. Saimun Singla",
      "kind": "clinician",
      "focus": "Rheumatologist on TikTok",
@@ -425,7 +445,7 @@
      "confidence": "high"
     },
     {
-     "rank": 16,
+     "rank": 17,
      "name": "Eileen Davidson (Chronic Eileen)",
      "kind": "patient advocate",
      "focus": "Rheumatoid arthritis patient advocate and blogger",
@@ -656,10 +676,38 @@
   {
    "condition": "Migraines & headaches",
    "searched": "2026-12-19",
-   "notes": "10 individuals found, not 20; the web-search quota ran out, so the list is incomplete. Migraine creators are mostly TikTok-first. Several of the largest are doctor accounts whose real names could not be verified (The Migraine Doc, The Headache Doctor, Dr Painkiller, Dr. Mina) and are marked low confidence. No celebrity advocates were checked, for example celebrities in paid campaigns for migraine drugs. Counts come from Social Blade on 2026-09 to 2026-12 where possible, otherwise from Feedspot or press, with as_of noted. Instagram and Facebook counts are mostly missing because those sites block fetching. A url of null means the profile URL was not verified.",
+   "notes": "10 individuals found, not 20; the web-search quota ran out, so the list is incomplete. Migraine creators are mostly TikTok-first. Several of the largest are doctor accounts whose real names could not be verified (The Migraine Doc, The Headache Doctor, Dr Painkiller, Dr. Mina) and are marked low confidence. No celebrity advocates were checked, for example celebrities in paid campaigns for migraine drugs. Counts come from Social Blade on 2026-09 to 2026-12 where possible, otherwise from Feedspot or press, with as_of noted. Instagram and Facebook counts are mostly missing because those sites block fetching. A url of null means the profile URL was not verified. Lady Gaga (about 61M on Instagram) has posted paid migraine-drug partnerships, but only occasionally; left out of the ranking so she doesn't swamp it. Pass 2 (2026-12-19): Pass 2 searched Feedspot (migraine YouTube and blog lists), HypeAuditor, Favikon, pharma celebrity campaigns and neurologist rankings. It added Dr. Radion (large Ukrainian headache/spine neurologist), Lady Gaga (sponsored Nurtec posts, low confidence) and three smaller patient bloggers. Individual creators focused on migraine are scarce above roughly 50K. Leads not added because no follower count could be retrieved before the fetch budget ran out: Dr. Abigail Chua (IG @headachedoc_chua), Dr. Dario Zagar (YouTube @dariozagarmd), @the_migraine_life (person unknown, 26.8K IG in 2022), Dr. Elena Gross and Spanish-language functional neurologist 'Doctor Bello'.",
    "people": [
     {
-     "rank": 1,
+     "name": "Dr. Radion",
+     "kind": "clinician",
+     "focus": "Neurologist posting on headache/migraine management alongside cervical and lumbar spine care",
+     "country": "UA",
+     "platforms": [
+      {
+       "platform": "Instagram",
+       "handle": "@doctor_radion",
+       "url": "https://www.instagram.com/doctor_radion/",
+       "followers": 1200000,
+       "as_of": "2026-12",
+       "source_url": "https://hypeauditor.com/top-instagram-health-medicine-ukraine/"
+      },
+      {
+       "platform": "YouTube",
+       "handle": "@dr.radion321",
+       "url": "https://www.youtube.com/@dr.radion321",
+       "followers": null,
+       "as_of": "2026-12",
+       "source_url": "https://vidiq.com/youtube-stats/channel/@dr.radion321/about/"
+      }
+     ],
+     "total_reach": 1200000,
+     "confidence": "medium",
+     "note": "Favikon says about 4.6M followers in total across YouTube, TikTok and Instagram (https://app.favikon.com/public/profile/dr-radion-65e2400da3352a700dc99818/), but it gives no breakdown, so reach here counts Instagram only. The content is about headache plus spine, so not purely migraine. Ukrainian/Polish-language audience (clinics in Kyiv, Odesa and Warsaw). YouTube count not retrieved.",
+     "rank": 1
+    },
+    {
+     "rank": 2,
      "name": "Brady Hoffman",
      "kind": "patient advocate",
      "focus": "Nursing student and creator who uses comedy to talk about living with migraine",
@@ -679,7 +727,7 @@
      "note": "He also has Instagram @bradyhoffman_ (count not found). WebMD profiles him as a 'Migraine Warrior'; what share of his posts are about migraine was not measured."
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "The Migraine Doc (@themigrainedoc)",
      "kind": "clinician",
      "focus": "Migraine-focused doctor account on TikTok",
@@ -699,7 +747,7 @@
      "note": "Real name and credentials not verified."
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Dr Painkiller (@doctor.painkiller)",
      "kind": "clinician",
      "focus": "Board-certified neurologist covering migraine, headache and chronic pain",
@@ -727,7 +775,7 @@
      "note": "Real name not verified. The Instagram figure is an undated 'Meta' count from motionapp."
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Alicia Wolf (The Dizzy Cook)",
      "kind": "patient advocate",
      "focus": "Recipes and lifestyle for vestibular migraine (author of The Dizzy Cook)",
@@ -771,7 +819,7 @@
      "note": "Instagram, Facebook and X counts are from Feedspot's listing for thedizzycook.com. Handles are confirmed by WebMD."
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "The Headache Doctor (@theheadachedoctor)",
      "kind": "clinician",
      "focus": "Headache and migraine relief tips on TikTok",
@@ -791,7 +839,7 @@
      "note": "Identity not verified. It may be Dr. Taves of Novera Headache Center, who hosts 'The Headache Doctor Podcast', but that link is unconfirmed."
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Beverly Coleman (Curly Beviie / Auntie Bev)",
      "kind": "patient advocate",
      "focus": "Dallas-based creator sharing life with migraine",
@@ -811,7 +859,7 @@
      "note": "Social Blade stopped tracking her in August 2024, so the count is stale. She is also on Instagram and YouTube as @curlybeviie (counts not found). Her account is lifestyle plus migraine."
     },
     {
-     "rank": 7,
+     "rank": 8,
      "name": "Dr. Mina (@migraineswithmina)",
      "kind": "clinician",
      "focus": "Headache neurologist; migraine education and a podcast",
@@ -831,7 +879,7 @@
      "note": "The 170K is her total across platforms as stated in the source, all entered under Instagram. Full name not verified."
     },
     {
-     "rank": 8,
+     "rank": 9,
      "name": "Dr. Suraj Malhan (@headacheguru)",
      "kind": "clinician",
      "focus": "Headache-focused physician on TikTok",
@@ -850,7 +898,7 @@
      "confidence": "high"
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Cannon Tekstar Hodge (Migraine Babe)",
      "kind": "patient advocate",
      "focus": "Migraine education and advocacy, plus a Substack",
@@ -870,7 +918,99 @@
      "note": "She is also on Instagram as @migrainebabe (count not found)."
     },
     {
-     "rank": 10,
+     "name": "Jennifer Bragdon (Migraine Strong)",
+     "kind": "patient advocate",
+     "focus": "Co-founder of the Migraine Strong blog and community, which covers migraine lifestyle and treatment education",
+     "country": "US",
+     "platforms": [
+      {
+       "platform": "Instagram",
+       "handle": "unknown",
+       "url": "https://bloggers.feedspot.com/migraine_blogs/",
+       "followers": 35300,
+       "as_of": "2026-12",
+       "source_url": "https://bloggers.feedspot.com/migraine_blogs/"
+      },
+      {
+       "platform": "Facebook",
+       "handle": "unknown",
+       "url": "https://bloggers.feedspot.com/migraine_blogs/",
+       "followers": 11500,
+       "as_of": "2026-12",
+       "source_url": "https://bloggers.feedspot.com/migraine_blogs/"
+      }
+     ],
+     "total_reach": 46800,
+     "confidence": "medium",
+     "note": "Migraine Strong is a jointly run brand, not a solo personal account. Handle not confirmed, and the URLs point to the Feedspot source.",
+     "rank": 11
+    },
+    {
+     "name": "Mark Canadic (Migraine Professional)",
+     "kind": "creator",
+     "focus": "Migraine Professional blog and podcast on natural and lifestyle approaches to migraine",
+     "country": "unknown",
+     "platforms": [
+      {
+       "platform": "Instagram",
+       "handle": "unknown",
+       "url": "https://bloggers.feedspot.com/migraine_blogs/",
+       "followers": 13500,
+       "as_of": "2026-12",
+       "source_url": "https://bloggers.feedspot.com/migraine_blogs/"
+      },
+      {
+       "platform": "Facebook",
+       "handle": "unknown",
+       "url": "https://bloggers.feedspot.com/migraine_blogs/",
+       "followers": 11500,
+       "as_of": "2026-12",
+       "source_url": "https://bloggers.feedspot.com/migraine_blogs/"
+      }
+     ],
+     "total_reach": 25000,
+     "confidence": "medium",
+     "note": "Handles not confirmed. The counts come from Feedspot's blog list.",
+     "rank": 12
+    },
+    {
+     "name": "Sarah Rathsack (My Migraine Life)",
+     "kind": "patient advocate",
+     "focus": "Patient advocate blogging about living with chronic migraine",
+     "country": "US",
+     "platforms": [
+      {
+       "platform": "Instagram",
+       "handle": "unknown",
+       "url": "https://bloggers.feedspot.com/migraine_blogs/",
+       "followers": 6300,
+       "as_of": "2026-12",
+       "source_url": "https://bloggers.feedspot.com/migraine_blogs/"
+      },
+      {
+       "platform": "X",
+       "handle": "unknown",
+       "url": "https://bloggers.feedspot.com/migraine_blogs/",
+       "followers": 5600,
+       "as_of": "2026-12",
+       "source_url": "https://bloggers.feedspot.com/migraine_blogs/"
+      },
+      {
+       "platform": "Facebook",
+       "handle": "unknown",
+       "url": "https://bloggers.feedspot.com/migraine_blogs/",
+       "followers": 3800,
+       "as_of": "2026-12",
+       "source_url": "https://bloggers.feedspot.com/migraine_blogs/"
+      }
+     ],
+     "total_reach": 15700,
+     "confidence": "medium",
+     "note": "Small reach. Included only because few individuals focused on migraine could be verified.",
+     "rank": 13
+    },
+    {
+     "rank": 14,
      "name": "Jaime Sanders (The Migraine Diva)",
      "kind": "patient advocate",
      "focus": "Long-time chronic migraine blogger and advocate",
@@ -1068,7 +1208,7 @@
   {
    "condition": "Sinus pressure",
    "searched": "2026-12-19",
-   "notes": "Only 8 individuals could be identified with verifiable counts; this niche has very few large creators. No sizeable patient-advocate creators for sinusitis/hay fever were found. The biggest reach comes from allergists and ENT surgeons whose content mixes sinus/allergy topics with general ENT or allergy content. Instagram and TikTok block direct fetching, so counts come from Social Blade (TikTok, daily table dated 2026-12-19), HypeAuditor, vidIQ (YouTube) and press articles. Instagram counts are missing for most ENTs (handles were found but counts could not be read), so their totals are understated. Excluded: Dr. Steven Gold and other ear-wax ENT creators (ear-focused, not sinus); Dr. Inna Husain (throat/voice focus, no count found); TikTok @boogerking__ (270.3K, Social Blade) because the person and credentials could not be identified. Most food-allergy creators were excluded as off-topic for sinus/hay fever.",
+   "notes": "Only 8 individuals could be identified with verifiable counts; this niche has very few large creators. No sizeable patient-advocate creators for sinusitis/hay fever were found. The biggest reach comes from allergists and ENT surgeons whose content mixes sinus/allergy topics with general ENT or allergy content. Instagram and TikTok block direct fetching, so counts come from Social Blade (TikTok, daily table dated 2026-12-19), HypeAuditor, vidIQ (YouTube) and press articles. Instagram counts are missing for most ENTs (handles were found but counts could not be read), so their totals are understated. Excluded: Dr. Steven Gold and other ear-wax ENT creators (ear-focused, not sinus); Dr. Inna Husain (throat/voice focus, no count found); TikTok @boogerking__ (270.3K, Social Blade) because the person and credentials could not be identified. Most food-allergy creators were excluded as off-topic for sinus/hay fever. Pass 2 (2026-12-19): Pass 2 (Sinus) verified only one new large creator, allergist Dr. Tania Elliott (about 830K). Two ENT YouTubers, Vik Veer - ENT Surgeon (217K) and Dr KK Karade ENT (101K), were left out because their content is mostly earwax and ear procedures. The TikToks @sinusandsnoringmd, @drnosebest (Tonia L. Farmer, MD) and @ibrar.hussain792 were found but not counted, because the shared web-fetch budget ran out. They are the next leads to check.",
    "people": [
     {
      "rank": 1,
@@ -1133,7 +1273,35 @@
      "confidence": "high"
     },
     {
-     "rank": 3,
+     "name": "Dr. Tania Elliott",
+     "kind": "clinician",
+     "focus": "Board-certified allergist/immunologist and media doctor; posts on allergies and seasonal/nasal symptoms alongside broader wellness",
+     "country": "US",
+     "platforms": [
+      {
+       "platform": "Instagram",
+       "handle": "@drtaniaelliott",
+       "url": "https://www.instagram.com/drtaniaelliott/",
+       "followers": 725337,
+       "as_of": "2026-12",
+       "source_url": "https://socialblade.com/instagram/user/drtaniaelliott"
+      },
+      {
+       "platform": "TikTok",
+       "handle": "@drtaniaelliott",
+       "url": "https://www.tiktok.com/@drtaniaelliott",
+       "followers": 106000,
+       "as_of": "2026-12",
+       "source_url": "https://motionapp.com/creator/drtaniaelliott/"
+      }
+     ],
+     "total_reach": 831337,
+     "confidence": "medium",
+     "note": "Counts are current, but much of her content is general health and wellness rather than allergy-only. The TikTok date comes from the source's stored copy (2026-12-03), not a date the page itself states.",
+     "rank": 3
+    },
+    {
+     "rank": 4,
      "name": "NH ENT Specialist (Pakar ENT Shah Alam)",
      "kind": "clinician",
      "focus": "Malaysian ENT specialist account posting nose/sinus/ear procedures (individual identity not confirmed)",
@@ -1152,7 +1320,7 @@
      "confidence": "low"
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Dr. Amiirah Aujnarain",
      "kind": "clinician",
      "focus": "Pediatric allergist/immunologist; allergy testing and allergy education (leans food allergy)",
@@ -1171,7 +1339,7 @@
      "confidence": "low"
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Dr. Nishant Reddy",
      "kind": "clinician",
      "focus": "ENT/rhinologist; sinus, nasal and allergy education",
@@ -1190,7 +1358,7 @@
      "confidence": "high"
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Dr. Farah Khan",
      "kind": "clinician",
      "focus": "Allergist/immunologist at Nationwide Children's Hospital; allergy and asthma education on Instagram",
@@ -1209,7 +1377,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 7,
+     "rank": 8,
      "name": "Dr. Shamim (Dr Shamim Sinus Center)",
      "kind": "clinician",
      "focus": "ENT running a sinus center; sinus procedures and education",
@@ -1228,7 +1396,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 8,
+     "rank": 9,
      "name": "Dr. Payel Gupta",
      "kind": "clinician",
      "focus": "Allergist, owner of Ease Allergy; seasonal/environmental allergy and asthma tips",
@@ -1316,7 +1484,7 @@
   {
    "condition": "Back & neck",
    "searched": "2026-12-19",
-   "notes": "The biggest back/neck creators are almost all chiropractors and physical therapists. Most chiropractor accounts are adjustment ('cracking') videos aimed at back and neck pain, which are partly entertainment or ASMR. Their audiences are large but may be less condition-specific than patient-education channels like Dr. Rowe, Bob & Brad, Tone and Tighten and Dr. Furlan. No patient-advocate creator came close to these sizes. Counts come from vidIQ (YouTube), Social Blade (TikTok, daily table up to 2026-12-19) and Feedspot lists retrieved December 2026. Instagram and Facebook could not be fetched, so most totals cover only YouTube and TikTok and understate true reach. Social Blade reports @dr.cracks and @drtubio as no longer tracked (possibly banned or deleted; last data 2025-03). Excluded as general-PT/fitness rather than back-focused: AskDoctorJo (2.5M YT), Physiotutors, Squat University, ATHLEAN-X.",
+   "notes": "The biggest back/neck creators are almost all chiropractors and physical therapists. Most chiropractor accounts are adjustment ('cracking') videos aimed at back and neck pain, which are partly entertainment or ASMR. Their audiences are large but may be less condition-specific than patient-education channels like Dr. Rowe, Bob & Brad, Tone and Tighten and Dr. Furlan. No patient-advocate creator came close to these sizes. Counts come from vidIQ (YouTube), Social Blade (TikTok, daily table up to 2026-12-19) and Feedspot lists retrieved December 2026. Instagram and Facebook could not be fetched, so most totals cover only YouTube and TikTok and understate true reach. Social Blade reports @dr.cracks and @drtubio as no longer tracked (possibly banned or deleted; last data 2025-03). Excluded as general-PT/fitness rather than back-focused: AskDoctorJo (2.5M YT), Physiotutors, Squat University, ATHLEAN-X. Pass 2 (2026-12-19): Pass 2 found no reports that the TikTok accounts @dr.cracks (8.4M) or @drtubio (2.1M) were banned. Both were still listed on Feedspot as of Aug 2026. Lead for back/neck: Dr. Stratton Poulson, a Dallas chiropractor (YouTube @dr.strattonpoulson, 1.23M subscribers per vidIQ on 2026-10-27), covers neck/back pain and headaches.",
    "people": [
     {
      "rank": 1,
@@ -1335,7 +1503,8 @@
       }
      ],
      "total_reach": 7800000,
-     "confidence": "low"
+     "confidence": "medium",
+     "note": "No evidence of a ban found. Feedspot's Chiropractic TikTok list (updated 2026-08-19) still lists @dr.cracks at 8.4M followers (https://creators.feedspot.com/chiropractic_tiktok_influencers/). Favikon shows about 10.1M across 3 platforms. A direct TikTok check was blocked (robots), and searches for a ban or removal returned nothing for him, so the account is presumed active as of Aug 2026 but was not confirmed live in Dec 2026."
     },
     {
      "rank": 2,
@@ -1611,7 +1780,8 @@
       }
      ],
      "total_reach": 2870000,
-     "confidence": "low"
+     "confidence": "low",
+     "note": "TikTok is @drtubio, not banned per available sources. Feedspot's Chiropractic TikTok list (updated 2026-08-19) shows 2.1M followers (https://creators.feedspot.com/chiropractic_tiktok_influencers/). Playboard shows about 1M YouTube subscribers. Not checked directly on TikTok."
     },
     {
      "rank": 14,
@@ -2582,7 +2752,7 @@
   {
    "condition": "Fibromyalgia",
    "searched": "2026-12-19",
-   "notes": "Only 17 individuals could be listed with confidence. Fibromyalgia-specific creators are small (mostly under 150K reach). The one large account is Dr. Andrea Furlan, a chronic-pain physician whose videos often cover fibromyalgia. Counts come from vidIQ (Nov 2026), Feedspot YouTube and podcast lists (retrieved Nov-Dec 2026), HypeAuditor's Instagram fibromyalgia category (2026), Collabstr, and The Good Body (2022, marked low). Most of HypeAuditor's 'fibromyalgia' category turned out to be off-topic accounts (fashion, faith, relationships) and was dropped after checking each one. Borderline people left out: (1) Judith Arias (@judiitharias_, Spain), a lifestyle TikToker with about 15M TikTok and about 2M Instagram followers as of Mar 2023 per Hola. She disclosed fibromyalgia publicly, but it was not confirmed as a recurring theme; worth a manual check as a possible 'celebrity advocate'. (2) Tracey King (@traceywinter1, UK TikTok, about 377K followers, Apr 2026, per KentOnline). She posts mostly family content and talks about her fibromyalgia openly. (3) Lady Gaga disclosed fibromyalgia but does not actively post about it, so she is excluded. (4) ME/CFS overlap creators Raelan Agle (podcast), Pippa Stacey (@lifeofpippa) and Jen Brea (@jenbrea) were checked, but no follower counts could be found for them. (5) Lory Valadez (Houston, 50K+ followers per a 2024 KPRC article) was left out because no handle was given. url is null where the exact profile URL was not confirmed.",
+   "notes": "Only 17 individuals could be listed with confidence. Fibromyalgia-specific creators are small (mostly under 150K reach). The one large account is Dr. Andrea Furlan, a chronic-pain physician whose videos often cover fibromyalgia. Counts come from vidIQ (Nov 2026), Feedspot YouTube and podcast lists (retrieved Nov-Dec 2026), HypeAuditor's Instagram fibromyalgia category (2026), Collabstr, and The Good Body (2022, marked low). Most of HypeAuditor's 'fibromyalgia' category turned out to be off-topic accounts (fashion, faith, relationships) and was dropped after checking each one. Borderline people left out: (1) Judith Arias (@judiitharias_, Spain), a lifestyle TikToker with about 15M TikTok and about 2M Instagram followers as of Mar 2023 per Hola. She disclosed fibromyalgia publicly, but it was not confirmed as a recurring theme; worth a manual check as a possible 'celebrity advocate'. (2) Tracey King (@traceywinter1, UK TikTok, about 377K followers, Apr 2026, per KentOnline). She posts mostly family content and talks about her fibromyalgia openly. (3) Lady Gaga disclosed fibromyalgia but does not actively post about it, so she is excluded. (4) ME/CFS overlap creators Raelan Agle (podcast), Pippa Stacey (@lifeofpippa) and Jen Brea (@jenbrea) were checked, but no follower counts could be found for them. (5) Lory Valadez (Houston, 50K+ followers per a 2024 KPRC article) was left out because no handle was given. url is null where the exact profile URL was not confirmed. Cristiane Alencar (Brazilian nurse, about 1.3M on Instagram) posts general pain relief; her fibromyalgia link is weak, so she is left out of the ranking. Pass 2 (2026-12-19): Judith Arias (TikTok @juditharias 19.6M; Instagram @juditharias_ 2.4M; YouTube 279K, per Favikon) disclosed her fibromyalgia in March 2023, but her content is beauty, humour and motherhood, and no regular fibromyalgia posting was found, so she is not added. Lady Gaga, Alicia Machado and Chilean presenter Eli de Caso, who posted about fibromyalgia on Instagram in 2024 and 2025 (follower count not found), were not added either. Pass 2 found only one new candidate (low confidence), because HypeAuditor's fibromyalgia category is mostly unrelated fashion accounts and the fetch budget ran out. The real names behind 'Fibro Mom' (YouTube 7.7K, Feedspot 2026-12) and 'Painfreekitchen' could not be confirmed.",
    "people": [
     {
      "rank": 1,
@@ -3127,7 +3297,7 @@
   {
    "condition": "Breathing",
    "searched": "2026-12-19",
-   "notes": "Only 11 individuals found with verifiable counts; the shared web-search budget (200 calls/turn across all agents) ran out mid-research, so this list is INCOMPLETE, not a true top 20. Likely gaps: pulmonologist/RT TikTok creators (e.g. @breathdrmkono, seen but count not retrievable), Indian Hindi-language pulmonologist YouTube channels, cystic-fibrosis/lung-transplant TikTokers, Dr. Purvi Parikh (@allergistmommd, allergy+asthma; count not retrievable). Instagram/TikTok/X block direct fetching; counts mostly from HypeAuditor profile pages (Sep-Dec 2026) or press articles. Allergists (Rubin, Khan, Jones, Gupta) post about allergy AND asthma; asthma is a recurring theme but not their only one. Excluded: Doctor Sood (2.8M TikTok, general doctor), Dr Sooj (general GP), Mary Asher @mary.eats.stl (CF patient but account is now food, 49.6K), Patrick McKeown is a breathing coach (Buteyko/asthma is a recurring theme) - kept but flagged. Respiratory Therapy Zone (1.2M YouTube) is treated as a brand/org. Followers=null means no count could be found.",
+   "notes": "Only 11 individuals found with verifiable counts; the shared web-search budget (200 calls/turn across all agents) ran out mid-research, so this list is INCOMPLETE, not a true top 20. Likely gaps: pulmonologist/RT TikTok creators (e.g. @breathdrmkono, seen but count not retrievable), Indian Hindi-language pulmonologist YouTube channels, cystic-fibrosis/lung-transplant TikTokers, Dr. Purvi Parikh (@allergistmommd, allergy+asthma; count not retrievable). Instagram/TikTok/X block direct fetching; counts mostly from HypeAuditor profile pages (Sep-Dec 2026) or press articles. Allergists (Rubin, Khan, Jones, Gupta) post about allergy AND asthma; asthma is a recurring theme but not their only one. Excluded: Doctor Sood (2.8M TikTok, general doctor), Dr Sooj (general GP), Mary Asher @mary.eats.stl (CF patient but account is now food, 49.6K), Patrick McKeown is a breathing coach (Buteyko/asthma is a recurring theme) - kept but flagged. Respiratory Therapy Zone (1.2M YouTube) is treated as a brand/org. Followers=null means no count could be found. Pass 2 (2026-12-19): Pass 2 (Breathing) added MedCram's Dr. Roger Seheult (1.75M YouTube) and three small or stale lung creators. The @breathdrmkono lead has only about 5K followers. @allergistmommd is not Dr. Purvi Parikh: Social Blade shows a 50-follower account named 'NM', and her real handle was not found. Still missing: Hindi lung-doctor YouTube counts (candidates not counted: Lung Fit Body Fit by Dr. Naveen Ailawadi, Dr. Jeenam Shah, Lungsukh by Dr. Ankush) and current counts for CF and lung-transplant creators such as oxygengirleats and the @fight2breathe couple. The web-fetch budget ran out mid-pass.",
    "people": [
     {
      "rank": 1,
@@ -3165,7 +3335,27 @@
      "confidence": "medium"
     },
     {
-     "rank": 2,
+     "name": "Dr. Roger Seheult (MedCram)",
+     "kind": "clinician",
+     "focus": "Pulmonary/critical-care and sleep physician; MedCram YouTube lectures heavy on lungs, asthma/COPD, COVID and breathing physiology",
+     "country": "US",
+     "platforms": [
+      {
+       "platform": "YouTube",
+       "handle": "@medcram",
+       "url": "https://www.youtube.com/channel/UCG-iSMVtWbbwDDXgXXypARQ",
+       "followers": 1750000,
+       "as_of": "2026-11",
+       "source_url": "https://vidiq.com/youtube-stats/channel/@medcram/about/index.md"
+      }
+     ],
+     "total_reach": 1750000,
+     "confidence": "medium",
+     "note": "Count is solid (vidIQ, 2026-11-08); channel is general medical education, not breathing-only, and is branded MedCram with co-presenters such as Kyle Allred, PA.",
+     "rank": 2
+    },
+    {
+     "rank": 3,
      "name": "Dr. Mike Hansen",
      "kind": "clinician",
      "focus": "Pulmonary & critical care physician; medical education videos incl. lung disease (also general medicine/GLP-1 topics; no uploads in 60+ days per Heepsy)",
@@ -3184,7 +3374,7 @@
      "confidence": "low"
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Sophie Grace Holmes",
      "kind": "patient advocate",
      "focus": "Endurance runner/fitness coach living with cystic fibrosis; CF awareness",
@@ -3203,7 +3393,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Dr. Prashant Saxena",
      "kind": "clinician",
      "focus": "Indian pulmonologist ('Lung health expert'); lung health education reels",
@@ -3222,7 +3412,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Ben Mudge",
      "kind": "patient advocate",
      "focus": "Bodybuilder/personal trainer with cystic fibrosis (CF Strength); fitness and CF content",
@@ -3241,7 +3431,7 @@
      "confidence": "low"
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Benat Broderick",
      "kind": "patient advocate",
      "focus": "Dublin TikTok creator with cystic fibrosis; newsreader-style videos, CF/Kaftrio advocacy",
@@ -3260,7 +3450,27 @@
      "confidence": "low"
     },
     {
-     "rank": 7,
+     "name": "Anna Fant",
+     "kind": "patient advocate",
+     "focus": "Cystic fibrosis awareness TikToker (Albertville, Alabama)",
+     "country": "US",
+     "platforms": [
+      {
+       "platform": "TikTok",
+       "handle": "unknown",
+       "url": "https://www.waff.com/2021/12/11/albertville-woman-uses-tiktok-spread-awareness-cystic-fibrosis/",
+       "followers": 46000,
+       "as_of": "2021-12",
+       "source_url": "https://www.waff.com/2021/12/11/albertville-woman-uses-tiktok-spread-awareness-cystic-fibrosis/"
+      }
+     ],
+     "total_reach": 46000,
+     "confidence": "low",
+     "note": "Count is from a December 2021 news story; the handle was not stated, and current activity was not verified. The url is the news story, not the profile.",
+     "rank": 8
+    },
+    {
+     "rank": 9,
      "name": "Patrick McKeown",
      "kind": "creator",
      "focus": "Breathing coach (Buteyko/Oxygen Advantage); had asthma, breathing exercises for asthma are a recurring theme alongside sport/sleep breathwork",
@@ -3279,7 +3489,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 8,
+     "rank": 10,
      "name": "Jimmy McKanna (RT Clinic)",
      "kind": "clinician",
      "focus": "Respiratory therapist since 2007; RT clinical/exam education videos",
@@ -3298,7 +3508,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 9,
+     "rank": 11,
      "name": "Dr. Farah Khan",
      "kind": "clinician",
      "focus": "Allergist/immunologist (pediatric); allergy and asthma education",
@@ -3317,7 +3527,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 10,
+     "rank": 12,
      "name": "Dr. Douglas H. Jones",
      "kind": "clinician",
      "focus": "Allergist/immunologist; allergy, asthma and immunology education, podcast host",
@@ -3336,7 +3546,27 @@
      "confidence": "medium"
     },
     {
-     "rank": 11,
+     "name": "Jessica Hernandez",
+     "kind": "patient advocate",
+     "focus": "Chronicled her heart-lung transplant (UAB, February 2022) on TikTok",
+     "country": "US",
+     "platforms": [
+      {
+       "platform": "TikTok",
+       "handle": "@im_jess_kidding_",
+       "url": "https://www.tiktok.com/@im_jess_kidding_",
+       "followers": 14000,
+       "as_of": "2021-10",
+       "source_url": "https://www.uabmedicine.org/news/20-year-old-chronicles-heart-lung-transplant-journey-on-tiktok/"
+      }
+     ],
+     "total_reach": 14000,
+     "confidence": "low",
+     "note": "Stale count from a 2021 hospital news story; current followers and activity were not verified.",
+     "rank": 13
+    },
+    {
+     "rank": 14,
      "name": "Dr. Payel Gupta",
      "kind": "clinician",
      "focus": "Allergist/immunologist (NYC), asthma and allergy education; quoted lung-health expert",
@@ -3353,6 +3583,26 @@
      ],
      "total_reach": 11115,
      "confidence": "medium"
+    },
+    {
+     "name": "Dr. Mkono",
+     "kind": "clinician",
+     "focus": "Lung-health doctor on TikTok (display name 'Dr Mkono MD | Lung Health')",
+     "country": "unknown",
+     "platforms": [
+      {
+       "platform": "TikTok",
+       "handle": "@breathdrmkono",
+       "url": "https://www.tiktok.com/@breathdrmkono",
+       "followers": 5145,
+       "as_of": "2026-04",
+       "source_url": "https://socialblade.com/tiktok/user/breathdrmkono"
+      }
+     ],
+     "total_reach": 5145,
+     "confidence": "medium",
+     "note": "Lead checked: the account is real but small; the latest Social Blade data is from April 2026. First name not found.",
+     "rank": 15
     }
    ],
    "orgs": [
@@ -4213,10 +4463,38 @@
   {
    "condition": "Ear pressure & vertigo",
    "searched": "2026-12-19",
-   "notes": "Niche: only 8 individuals with verifiable counts found; list not padded. Counts from Social Blade/HypeAuditor profile pages (2026-09 to 2026-12) and Feedspot lists. Web search budget ran out mid-research, so further vestibular PT, Meniere's patient and vestibular-migraine TikTok creators could not be found or verified; a follow-up pass is likely to add more mid-size (10K-100K) accounts. Excluded: celebrities with Meniere's (Jessie J, Huey Lewis) who do not post about it regularly; general PT/chiropractor accounts with single viral Epley videos (e.g., @drsamsmith, 87.8K TikTok, general PT); ear-wax/hearing-aid channels (Audiology Associates UK 613K, Durham Hearing Specialists 336K) since vertigo/tinnitus is not their focus. Facebook counts mostly unavailable. Meniere's Muse podcast (Heather Davies) exists but no public audience numbers.",
+   "notes": "Niche: only 8 individuals with verifiable counts found; list not padded. Counts from Social Blade/HypeAuditor profile pages (2026-09 to 2026-12) and Feedspot lists. Web search budget ran out mid-research, so further vestibular PT, Meniere's patient and vestibular-migraine TikTok creators could not be found or verified; a follow-up pass is likely to add more mid-size (10K-100K) accounts. Excluded: celebrities with Meniere's (Jessie J, Huey Lewis) who do not post about it regularly; general PT/chiropractor accounts with single viral Epley videos (e.g., @drsamsmith, 87.8K TikTok, general PT); ear-wax/hearing-aid channels (Audiology Associates UK 613K, Durham Hearing Specialists 336K) since vertigo/tinnitus is not their focus. Facebook counts mostly unavailable. Meniere's Muse podcast (Heather Davies) exists but no public audience numbers. Pass 2 (2026-12-19): Pass 2 added 7 people, mostly small vestibular and tinnitus clinicians plus Daisy Kent as a celebrity advocate. Borderline lead left out: Dr. Joe Damiani, DPT (TikTok @drjoedamiani 621.5K; Instagram 1.64M), who posts PPPD and dizziness videos but presents himself as a 'TMJ, Head & Neck Specialist'. Still missing: any Ménière's or vestibular-migraine patient creator above 50K (Jessie J and Huey Lewis do not post about it regularly). Also unverified: the Instagram and TikTok counts for most vestibular PTs, because TikTok and Instagram pages could not be fetched.",
    "people": [
     {
-     "rank": 1,
+     "name": "Daisy Kent",
+     "kind": "celebrity advocate",
+     "focus": "Bachelor star with Ménière's disease; posts about her hearing loss and cochlear implant, and runs the Hear Your Heart nonprofit",
+     "country": "US",
+     "platforms": [
+      {
+       "platform": "Instagram",
+       "handle": "@daisyykent",
+       "url": "https://www.instagram.com/daisyykent/",
+       "followers": 897846,
+       "as_of": "2026-12",
+       "source_url": "https://hypeauditor.com/instagram/daisyykent/"
+      },
+      {
+       "platform": "TikTok",
+       "handle": "@daisyykent",
+       "url": "https://www.tiktok.com/@daisyykent",
+       "followers": 508500,
+       "as_of": "2026-12",
+       "source_url": "https://socialblade.com/tiktok/user/daisyykent"
+      }
+     ],
+     "total_reach": 1406346,
+     "confidence": "medium",
+     "note": "Her advocacy is mostly about hearing loss and cochlear implants, not vertigo, and much of her feed is lifestyle and Bachelor content. Her TikTok implant-activation video drew 12M+ views (Wikipedia).",
+     "rank": 1
+    },
+    {
+     "rank": 2,
      "name": "Alicia Wolf (The Dizzy Cook)",
      "kind": "patient advocate",
      "focus": "Vestibular migraine patient; migraine-diet recipes, VM education, cookbook author",
@@ -4251,7 +4529,7 @@
      "confidence": "high"
     },
     {
-     "rank": 2,
+     "rank": 3,
      "name": "Dr. Ben Thompson (Treble Health)",
      "kind": "clinician",
      "focus": "Audiologist; tinnitus relief videos and 'Tinnitus Relief' podcast (channel branded Treble Health)",
@@ -4286,7 +4564,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 3,
+     "rank": 4,
      "name": "Amy Moore, PT, DPT (The Dizzy PT)",
      "kind": "clinician",
      "focus": "Vestibular physical therapist; dizziness/vertigo exercises and education",
@@ -4313,7 +4591,27 @@
      "confidence": "high"
     },
     {
-     "rank": 4,
+     "name": "Dr. Yonit Arthur (The Steady Coach)",
+     "kind": "clinician",
+     "focus": "Audiologist and coach for chronic dizziness, PPPD, vestibular migraine and tinnitus recovery; also hosts The Steady Coach podcast",
+     "country": "unknown",
+     "platforms": [
+      {
+       "platform": "YouTube",
+       "handle": "@thesteadycoach",
+       "url": "https://www.youtube.com/@thesteadycoach",
+       "followers": 65700,
+       "as_of": "2026-12",
+       "source_url": "https://socialblade.com/youtube/handle/thesteadycoach"
+      }
+     ],
+     "total_reach": 65700,
+     "confidence": "medium",
+     "note": "The channel is a brand that other coaches also appear on. The Instagram @thesteadycoach has 41 followers and is probably not hers, so it is left out.",
+     "rank": 5
+    },
+    {
+     "rank": 6,
      "name": "Sara & Sydney (Dizzy Diagnostics)",
      "kind": "clinician",
      "focus": "Duo of vestibular physical therapists; BPPV, vestibular migraine, PPPD education",
@@ -4332,7 +4630,7 @@
      "confidence": "high"
     },
     {
-     "rank": 5,
+     "rank": 7,
      "name": "Paul Harrison",
      "kind": "creator",
      "focus": "Tinnitus sound-therapy / white-noise masking videos",
@@ -4351,7 +4649,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 6,
+     "rank": 8,
      "name": "Liam (Liam Stops Tinnitus)",
      "kind": "patient advocate",
      "focus": "Personal tinnitus channel (313 videos); surname not confirmed",
@@ -4370,7 +4668,7 @@
      "confidence": "medium"
     },
     {
-     "rank": 7,
+     "rank": 9,
      "name": "The Vertigo Doctor",
      "kind": "clinician",
      "focus": "Vertigo/BPPV and dizziness treatment videos (clinician name not confirmed)",
@@ -4389,7 +4687,86 @@
      "confidence": "low"
     },
     {
-     "rank": 8,
+     "name": "Dr. Krystof Lasinski (Practical Neuro-otology)",
+     "kind": "clinician",
+     "focus": "Physical therapist making educational videos on vertigo and dizziness",
+     "country": "unknown",
+     "platforms": [
+      {
+       "platform": "YouTube",
+       "handle": "@drkrystoflasinski",
+       "url": "https://www.youtube.com/channel/UCfC51eq9me6YQmx_1PooadQ",
+       "followers": 10000,
+       "as_of": "2026-12",
+       "source_url": "https://socialblade.com/youtube/handle/drkrystoflasinski"
+      }
+     ],
+     "total_reach": 10000,
+     "confidence": "low",
+     "note": "The channel page also calls him 'The Vertigo Doctor'. Check that he is not the person behind the existing entry 'The Vertigo Doctor' (@thevertigodoctor, a separate YouTube channel with 12.3K subscribers per Social Blade, 2026-12).",
+     "rank": 10
+    },
+    {
+     "name": "Dr. Abbie Ross (Balancing Act Rehab)",
+     "kind": "clinician",
+     "focus": "Vestibular physical therapist; hosts the Talk Dizzy To Me podcast; posts on PPPD, BPPV and vestibular rehab",
+     "country": "US",
+     "platforms": [
+      {
+       "platform": "TikTok",
+       "handle": "@balancingactrehab",
+       "url": "https://www.tiktok.com/@balancingactrehab",
+       "followers": 9430,
+       "as_of": "2026-12",
+       "source_url": "https://socialblade.com/tiktok/user/balancingactrehab"
+      }
+     ],
+     "total_reach": 9430,
+     "confidence": "medium",
+     "note": "The TikTok is her practice's account, not a personal one.",
+     "rank": 11
+    },
+    {
+     "name": "Guy (Your Tinnitus Guy)",
+     "kind": "creator",
+     "focus": "Tinnitus and hearing-loss coach who has lived with severe tinnitus for 15+ years",
+     "country": "unknown",
+     "platforms": [
+      {
+       "platform": "YouTube",
+       "handle": "@yourtinnitusguy",
+       "url": "https://www.youtube.com/@YourTinnitusGuy",
+       "followers": 8700,
+       "as_of": "2026-12",
+       "source_url": "https://socialblade.com/youtube/handle/yourtinnitusguy"
+      }
+     ],
+     "total_reach": 8700,
+     "confidence": "medium",
+     "note": "No surname is published.",
+     "rank": 12
+    },
+    {
+     "name": "Dr. Anthony Veglia (Dizzy Therapy)",
+     "kind": "clinician",
+     "focus": "Vestibular physical therapist; makes educational videos on dizziness, imbalance and vertigo",
+     "country": "US",
+     "platforms": [
+      {
+       "platform": "YouTube",
+       "handle": "@DizzyTherapy",
+       "url": "https://www.youtube.com/@DizzyTherapy",
+       "followers": 5730,
+       "as_of": "2026-12",
+       "source_url": "https://socialblade.com/youtube/handle/dizzytherapy"
+      }
+     ],
+     "total_reach": 5730,
+     "confidence": "medium",
+     "rank": 13
+    },
+    {
+     "rank": 14,
      "name": "Dr Surangi Mendis (dizzy_doc)",
      "kind": "clinician",
      "focus": "Consultant audiovestibular physician and headache specialist",
@@ -4406,6 +4783,26 @@
      ],
      "total_reach": 5575,
      "confidence": "high"
+    },
+    {
+     "name": "Maria (Tinnitus With Maria)",
+     "kind": "patient advocate",
+     "focus": "TikTok creator posting about living with tinnitus",
+     "country": "unknown",
+     "platforms": [
+      {
+       "platform": "TikTok",
+       "handle": "@tinnituswithmaria",
+       "url": "https://www.tiktok.com/@tinnituswithmaria",
+       "followers": 4965,
+       "as_of": "2026-12",
+       "source_url": "https://socialblade.com/tiktok/user/tinnituswithmaria"
+      }
+     ],
+     "total_reach": 4965,
+     "confidence": "low",
+     "note": "Small account. Could not confirm what her content is about beyond the account name.",
+     "rank": 15
     }
    ],
    "orgs": [
