@@ -87,7 +87,7 @@
 /* Conditions grid: each links to its research page on the support side. */
 .conds-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem;
               grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
-.conds-grid a { display: block; height: 100%; box-sizing: border-box; padding: 1rem 1.1rem; border-radius: 16px;
+.conds-grid a { display: grid; grid-template-columns: 2.6rem 1fr; grid-template-rows: auto 1fr; column-gap: 0.85rem; align-items: start; height: 100%; box-sizing: border-box; padding: 1rem 1.1rem; border-radius: 16px;
                 background: var(--mk-panel); border: 1px solid var(--mk-rule); text-decoration: none; color: var(--mk-ink); }
 .conds-grid a:hover, .conds-grid a:focus-visible { border-color: var(--orange); }
 .conds-grid strong { display: block; font-size: 1.1rem; color: var(--gold); }            /* 9.6:1 on navy */
@@ -99,7 +99,7 @@
 
 .card-demo { max-width: 22rem; margin: 0 auto; padding: 1.5rem; border-radius: 22px;
              background: linear-gradient(180deg, #141F38, #05050D); border: 1px solid var(--mk-rule); }
-.card-demo .kicker { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 0; }
+.card-demo .kicker { font-size: 1rem; font-weight: 700; color: var(--gold); margin: 0; }
 .card-demo .big { font-family: "Source Sans 3", -apple-system, sans-serif; font-weight: 900; font-size: 1.8rem; line-height: 1.1; margin: 0.5rem 0; }
 .card-demo p { color: var(--mk-soft); margin: 0; }
 
@@ -130,4 +130,14 @@
   .mk-nav { justify-content: center; }
   .mk-nav .logo { width: 130px; }
   .mk-nav ul { justify-content: center; gap: 0 1rem; font-size: 0.9rem; }
+}
+
+/* Condition icons: white line drawings from the sprite at the top of the page. */
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.ci { grid-row: span 2; width: 2.6rem; height: 2.6rem; fill: none; stroke: #FFFFFF; stroke-width: 1.7;
+      stroke-linecap: round; stroke-linejoin: round; }
+.conds-grid strong, .conds-grid span { grid-column: 2; }
+@media (prefers-reduced-motion: no-preference) {
+  .ci { transition: transform .25s cubic-bezier(.3, 1.6, .5, 1); }
+  .conds-grid a:hover .ci, .conds-grid a:focus-visible .ci { transform: rotate(-10deg) scale(1.15); }
 }
