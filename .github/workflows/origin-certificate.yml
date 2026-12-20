@@ -1,0 +1,35 @@
+# Weekly check that GitHub Pages still has a valid certificate for www.howyafeels.com.
+# Cloudflare checks it on every request (SSL strict), so an expired one takes the site down.
+# A failure here emails the repo owner. What to do: infra/site-edge/README.md, "If the
+# certificate doesn't renew", in dubmeier/howyafeels.
+name: Origin certificate
+
+on:
+  schedule:
+    - cron: "17 15 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ask GitHub's servers directly (not Cloudflare) for the www certificate
+        run: |
+          set -euo pipefail
+          worst=99999
+          for ip in 185.199.108.153 185.199.109.153 185.199.110.153 185.199.111.153; do
+            pem=$(echo | timeout 15 openssl s_client -connect "${ip}:443" -servername www.howyafeels.com \
+              -verify_hostname www.howyafeels.com -verify_return_error 2>/dev/null | openssl x509 2>/dev/null || true)
+            if [ -z "${pem}" ]; then echo "::error::${ip}: no valid certificate for www.howyafeels.com"; worst=-1; continue; fi
+            end=$(echo "${pem}" | openssl x509 -noout -enddate | cut -d= -f2)
+            days=$(( ( $(date -d "${end}" +%s) - $(date +%s) ) / 86400 ))
+            echo "${ip}: ${days} days left (until ${end})"
+            [ "${days}" -lt "${worst}" ] && worst=${days}
+          done
+          if [ "${worst}" -lt 21 ]; then
+            echo "::error::GitHub's certificate for www.howyafeels.com is missing or has under 21 days left."
+            exit 1
+          fi

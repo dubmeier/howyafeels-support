@@ -1,0 +1,26 @@
+# How Ya Feels?
+
+> How Ya Feels? is a free iPhone and iPad app (coming soon to the App Store) for people whose aches and pains follow the weather. You tap once when something aches; the app saves the local pressure, humidity, temperature, wind and air quality at that moment, learns which weather goes with your rough days (it starts after about three taps), and gives you a heads-up before weather like that comes back. Logs and the model stay on the phone: no account, no ads, no tracking. Published by TXNMST LLC. Not a medical device and not medical advice.
+
+It is for joint pain and arthritis, migraines and headaches, back and neck pain, fibromyalgia, old injuries, sinus pressure, asthma and COPD (breathing), Raynaud's (cold fingers and toes), heat sensitivity (including MS) and ear pressure and vertigo.
+
+## The app
+
+- [Home](https://www.howyafeels.com/): what the app does and who it is for
+- [Help](https://www.howyafeels.com/help/): support home, getting the app, research by condition
+- [Support](https://www.howyafeels.com/support/): frequently asked questions and contact
+- [Privacy policy](https://www.howyafeels.com/privacy/): what stays on the phone, what leaves and why
+
+## What research says, by condition
+
+- [Weather and your body](https://www.howyafeels.com/weather/): overview
+- [Arthritis and joint pain](https://www.howyafeels.com/weather/joint-pain-arthritis/)
+- [Migraines and headaches](https://www.howyafeels.com/weather/migraine-headache/)
+- [Back and neck pain](https://www.howyafeels.com/weather/back-neck-pain/)
+- [Fibromyalgia](https://www.howyafeels.com/weather/fibromyalgia/)
+- [Old injuries](https://www.howyafeels.com/weather/old-injuries/)
+- [Sinus pressure](https://www.howyafeels.com/weather/sinus-pressure/)
+- [Asthma, COPD and breathing](https://www.howyafeels.com/weather/asthma-copd-breathing/)
+- [Raynaud's](https://www.howyafeels.com/weather/raynauds-cold-fingers-toes/)
+- [Heat sensitivity and MS](https://www.howyafeels.com/weather/heat-sensitivity-ms/)
+- [Ear pressure and vertigo](https://www.howyafeels.com/weather/ear-pressure-vertigo/)
