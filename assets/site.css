@@ -132,6 +132,7 @@ footer .horizon::before {
 }
 footer p { margin: 0.25rem 0; }
 footer a { color: var(--muted); }
+footer .social { margin-top: 0.75rem; line-height: 1.8; }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
