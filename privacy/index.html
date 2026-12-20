@@ -23,7 +23,7 @@
 <ul>
   <li>No account. No sign-in, email or name.</li>
   <li>Your logs and check-ins themselves never leave this phone. No server of ours could receive them. The conditions you pick stay here too, except as a yes or no in Weekly totals, and only if you turn that on. Each report goes with no ID, and we keep only totals across everyone. The one exception: if you turn on Help improve forecasts, the app sends us an encrypted copy of all of it about once a day, until you turn it off (see <a href="#beta">Help improve forecasts</a>).</li>
-  <li>What the app sends out: your rough area (about 1 km) to the Open-Meteo weather service, and Apple's own lookup for place names. Later, and only if you turn it on, a few weekly yes-or-no totals. And only if you turn on Help improve forecasts, an encrypted copy of your data.</li>
+  <li>What the app sends out: your rough area (about 1 km) to our weather relay, which passes it to the Open-Meteo weather service, and Apple's own lookup for place names. Later, and only if you turn it on, a few weekly yes-or-no totals. And only if you turn on Help improve forecasts, an encrypted copy of your data.</li>
   <li>No ads, no third-party SDKs, no tracking. Weekly totals is coming in a later update, and it will be off unless you turn it on (see <a href="#weekly-totals">Weekly totals</a>).</li>
   <li>Delete anything, any time: Settings, then Delete My Data. Deleted logs wait 30 days on your phone in case you change your mind, unless you erase them right away.</li>
 </ul>
@@ -70,16 +70,17 @@
 <p>Apple's backup encryption protects some keys with public-key cryptography, the kind a future large quantum computer might be able to break (see <a href="https://support.apple.com/guide/security/welcome/web">Apple Platform Security</a>). For the strongest protection of your logs, turn the backup setting off.</p>
 
 <h2 id="location">Location</h2>
-<p>With your permission, the app uses your location while you're using it, so it can fetch weather for where you are. To do this, it sends an approximate latitude and longitude, rounded to about 1 km, to the Open-Meteo weather service (<a href="https://open-meteo.com/">open-meteo.com</a>). The same rounded location is also sent to Open-Meteo's air-quality service, at most about every 6 hours, to get fine-particle pollution (PM2.5), which the forecast takes into account. That request includes no pain logs, name or account details, and no advertising or device identifier.</p>
-<p>If you log while offline, the log is saved with its time and rounded place, and its weather is filled in later: the next time you're online, the app asks Open-Meteo for that place's recent past hours. That request carries the same rounded coordinates and nothing about the log itself.</p>
-<p>Open-Meteo handles requests under its own <a href="https://open-meteo.com/en/terms">terms and privacy policy</a>. Its terms say its server logs, which can include the coordinates and your IP address, are deleted after 90 days. For this reason the app's App Store privacy label lists <strong>Coarse Location</strong>, used for app functionality only, not linked to you and not used for tracking. (The label also lists Health and Product Interaction, for the optional <a href="#weekly-totals">Weekly totals</a>.)</p>
+<p>With your permission, the app uses your location while you're using it, so it can fetch weather for where you are. To do this, it sends an approximate latitude and longitude, rounded to about 1 km, to our weather relay at wx.howyafeels.com. The relay passes that rounded location to the Open-Meteo weather service (<a href="https://open-meteo.com/">open-meteo.com</a>) and returns the forecast. The same rounded location goes the same way to Open-Meteo's air-quality service, at most about every 6 hours, to get fine-particle pollution (PM2.5), which the forecast takes into account. That request includes no pain logs, name or account details, and no advertising or device identifier.</p>
+<p>If you log while offline, the log is saved with its time and rounded place, and its weather is filled in later: the next time you're online, the app asks Open-Meteo, through the same relay, for that place's recent past hours. That request carries the same rounded coordinates and nothing about the log itself.</p>
+<p>Our relay keeps no logs of requests. To limit how often one connection can ask, it keeps a short-lived count under a scrambled form of the IP address, in memory only and never saved. Cloudflare, which runs the relay for us, sees your IP address, as the host of any website does, and handles it under its own <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</p>
+<p>Open-Meteo sees the relay's address and the rounded location, not your IP address. It handles requests under its own <a href="https://open-meteo.com/en/terms">terms and privacy policy</a>. Its terms say its server logs are deleted after 90 days. Because a rounded location leaves your phone, the app's App Store privacy label lists <strong>Coarse Location</strong>, used for app functionality only, not linked to you and not used for tracking. (The label also lists Health and Product Interaction, for the optional <a href="#weekly-totals">Weekly totals</a>.)</p>
 <p>To show a place name (such as "Portland, OR") and to search for cities, the app uses Apple's built-in geocoding service, which Apple handles under its own privacy policy.</p>
 <p>You can turn off location access at any time in iOS Settings and pick a city by hand instead.</p>
 
 <h2 id="what-left">What left your phone</h2>
 <p>In Settings, then Privacy, the app lists what it has sent out since you opened it. The list covers the last 20 or so requests:</p>
 <ul>
-  <li><strong>Weather requests to Open-Meteo:</strong> the time, the kind of request and the rounded location that was sent.</li>
+  <li><strong>Weather requests (through our relay to Open-Meteo):</strong> the time, the kind of request and the rounded location that was sent.</li>
   <li><strong>Place-name lookups with Apple:</strong> the time only.</li>
   <li><strong>Weekly totals</strong>, if you turned them on: the time and where they went. Every answer that was sent is listed under <strong>Sent totals</strong> (see <a href="#weekly-totals">Weekly totals</a>).</li>
 </ul>
@@ -99,7 +100,7 @@
 <h2 id="background">Background refresh</h2>
 <p>So heads-ups can arrive when the app is closed, iOS may wake How Ya Feels now and then (usually a few times a day, as iOS decides) to check the forecast for your heads-up place: your Home or Work place, as set in Default Location, or the rough area where you last opened the app.</p>
 <ul>
-  <li>It sends only that place's rounded coordinates (about 1 km) to Open-Meteo, the same request the app makes when it's open. It appears in <a href="#what-left">What left your phone</a> like any other request.</li>
+  <li>It sends only that place's rounded coordinates (about 1 km) through our relay to Open-Meteo, the same request the app makes when it's open. It appears in <a href="#what-left">What left your phone</a> like any other request.</li>
   <li>It doesn't use your location in the background, and the app doesn't ask for "Always" location access.</li>
   <li>To work out heads-ups while your phone is locked, the app keeps a summary of your personal weather pattern: the numbers its model learned, never your logs or check-in answers. This file uses the same protection as weather history (readable after the first unlock following a restart) and follows the backup setting. It is deleted when you delete your pain logs.</li>
   <li>The app also remembers the heads-up place's rounded coordinates and when it last scheduled heads-ups, so it doesn't send two too close together. These are cleared with your saved places and pain logs.</li>
