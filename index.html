@@ -4,36 +4,198 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/marketing.css">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#05050D">
-<title>How Ya Feels?</title>
+<!-- At launch, add the Smart App Banner: <meta name="apple-itunes-app" content="app-id=APP_ID"> -->
+<title>How Ya Feels? Weather heads-ups for aches and pains, on iPhone</title>
+<meta name="description" content="Tap when something aches. How Ya Feels? saves the weather, learns your own pattern and gives you a heads-up before weather like your rough days. For joints and arthritis, migraines and headaches, back and neck, fibromyalgia, old injuries, sinus pressure, breathing, cold fingers, heat sensitivity and ear pressure. Logs stay on your phone.">
+<link rel="canonical" href="https://dubmeier.github.io/howyafeels-support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="How Ya Feels?">
+<meta property="og:title" content="How Ya Feels? Feel it coming.">
+<meta property="og:description" content="One tap when something aches. It learns your weather and gives you a heads-up before rough days. All on your phone.">
+<meta property="og:url" content="https://dubmeier.github.io/howyafeels-support/">
+<meta property="og:image" content="https://dubmeier.github.io/howyafeels-support/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "name": "How Ya Feels?",
+      "alternateName": "How Ya Feels: Weather Pain",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "HealthApplication",
+      "description": "A one-tap journal for aches and pains that the weather brings. It saves the local pressure, humidity, temperature, wind and air quality with each tap, learns which weather goes with your rough days, and gives you a heads-up before weather like that comes back. Logs and the model stay on the phone. Not a medical device.",
+      "keywords": "weather pain, barometric pressure, joint pain, arthritis, migraine, headache, back pain, neck pain, fibromyalgia, old injuries, sinus pressure, asthma, COPD, Raynaud's, heat sensitivity, multiple sclerosis, ear pressure, vertigo, Meniere's",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "TXNMST LLC" },
+      "url": "https://dubmeier.github.io/howyafeels-support/",
+      "sameAs": [
+        "https://www.facebook.com/howyafeels",
+        "https://www.instagram.com/howyafeels",
+        "https://www.threads.net/@howyafeels",
+        "https://www.tiktok.com/@howyafeels",
+        "https://www.youtube.com/@howyafeels",
+        "https://x.com/howyafeelsapp",
+        "https://bsky.app/profile/howyafeels.bsky.social",
+        "https://www.pinterest.com/howyafeels",
+        "https://www.linkedin.com/company/howyafeels"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What does How Ya Feels? do?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You tap once when something aches. The app saves the weather at that moment. After about five taps it starts learning which weather goes with your rough days, and gives you a heads-up 2 to 24 hours before weather like that comes back." } },
+        { "@type": "Question", "name": "Which conditions is it for?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Anything the weather gets into for you. When you set up, you can pick joints and arthritis, migraines and headaches, back and neck, old injuries, fibromyalgia, sinus pressure, breathing (asthma, COPD), cold fingers and toes (Raynaud's), heat sensitivity (for example MS), and ear pressure and vertigo, or type your own. Pick as many as fit. It is a personal journal, not a medical device." } },
+        { "@type": "Question", "name": "Does my data leave my phone?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Your logs, check-ins and the model that learns your pattern stay on your phone. To fetch the weather, the app sends your rough area (about 1 km) to the Open-Meteo weather service. There is no account, no ads and no tracking, and we never sell your data." } },
+        { "@type": "Question", "name": "Do I need a watch or wearable?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Your taps are the data. If you allow it, the app also reads your iPhone's barometer while it is open." } },
+        { "@type": "Question", "name": "How much does it cost?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It's free, with no ads. It is coming soon to iPhone and iPad." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
-<body>
-<header class="sky">
-<h1 class="brand"><img class="logo" src="assets/logo.svg" alt="How Ya Feels?" width="320" height="134"></h1>
-<p class="promise">Feel it coming.</p>
-<p class="promise-sub">A private weather-pain tracker for iPhone.</p>
+<body class="mk">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <nav class="mk-nav" aria-label="Main">
+    <img class="logo" src="assets/logo.svg" alt="How Ya Feels?" width="150" height="63">
+    <ul>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#conditions">What it's for</a></li>
+      <li><a href="#private">Privacy</a></li>
+      <li><a href="support/">Support</a></li>
+    </ul>
+  </nav>
+
+  <h1>Feel it coming.</h1>
+  <p class="lede">Your body already reads the weather. How Ya Feels? turns that hunch into a heads-up, on your phone, for your eyes only.</p>
+  <p class="soon">Coming soon to iPhone and iPad</p>
+  <span class="soon-note">Free. No sign-up. No ads.</span>
+  <!-- At launch: replace the two lines above with the App Store badge linking to the listing. -->
+
+  <div class="notice" role="img" aria-label="Example heads-up on a lock screen: Heads up for around 4 PM. Pressure's falling fast, like your last rough days.">
+    <img class="icon" src="assets/apple-touch-icon.png" alt="" width="40" height="40">
+    <div>
+      <p class="who"><span>How Ya Feels?</span><span class="when">now</span></p>
+      <p>Heads up for around 4 PM. Pressure's falling fast, like your last rough days.</p>
+    </div>
+  </div>
+
+  <div class="horizon-scene" aria-hidden="true"><div class="sun"></div><div class="line"></div></div>
 </header>
-<main>
-<h2 id="get-the-app">Get the app</h2>
-<p>Coming soon to the iPhone App Store.</p>
-<!-- At launch: replace the line above with a link to the App Store page, e.g.
-     <p><a href="APP_STORE_URL">Get How Ya Feels? on the App Store</a></p> -->
-<p><strong>Got a card from someone?</strong> They made it on their own phone with How Ya Feels?, which keeps an eye on the weather for the aches and pains it brings. Only the card came with it: no place, no health details, nothing else about them.</p>
-<ul class="links">
-  <li><a href="weather/">Weather and your body: what research shows for each condition</a></li>
-  <li><a href="support/">Support</a></li>
-  <li><a href="privacy/">Privacy policy</a></li>
-  <li><a href="privacy/consumer-health-data.html">Consumer health data privacy policy</a></li>
-</ul>
+
+<main id="main">
+  <section id="how" class="center">
+    <h2>From a hunch to a heads-up.</h2>
+    <p class="intro">One tap. It learns you. That's the whole idea.</p>
+    <ol class="steps">
+      <li><h3>You tap.</h3><p>Something aches. One tap logs it. No sliders, no forms.</p></li>
+      <li><h3>It saves the sky.</h3><p>Pressure, humidity, temperature, wind and air quality, fetched for you.</p></li>
+      <li><h3>It learns you.</h3><p>Five taps in, it starts learning your weather. Good days teach it too.</p></li>
+      <li><h3>You plan around it.</h3><p>A heads-up 2, 4, 8 or 24 hours ahead. Never more than one every 6 hours.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="panel">
+      <div>
+        <h2>Not a pressure index. Your pattern.</h2>
+        <p>A pressure dial reads the same for everyone. How Ya Feels? looks at your own logs and learns which weather goes with your rough days.</p>
+        <p>Move the long walk. Do the errands early. A few days' outlook shows how much the coming weather looks like your logged days.</p>
+      </div>
+      <ul class="outlook" aria-label="Drawing of a five-day outlook, with Wednesday looking most like your rough days">
+        <li><span class="h30"></span>Mon</li>
+        <li><span class="h45"></span>Tue</li>
+        <li class="hot"><span class="h88"></span>Wed</li>
+        <li class="warm"><span class="h62"></span>Thu</li>
+        <li><span class="h25"></span>Fri</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="conditions">
+    <h2>For whatever the weather gets into.</h2>
+    <p class="intro">When you set up, pick everything that fits, or type your own. Each one gets a chance at its own pattern. Want the science first? Each link shows what research says.</p>
+    <ul class="conds-grid">
+      <li><a href="weather/joint-pain-arthritis/"><strong>Joints &amp; arthritis</strong><span>Humidity, falling pressure, wind, cold</span></a></li>
+      <li><a href="weather/migraine-headache/"><strong>Migraines &amp; headaches</strong><span>Pressure drops, heat, humidity, air quality</span></a></li>
+      <li><a href="weather/back-neck-pain/"><strong>Back &amp; neck</strong><span>Cold and damp, for some people</span></a></li>
+      <li><a href="weather/fibromyalgia/"><strong>Fibromyalgia</strong><span>Low pressure, humidity, cold</span></a></li>
+      <li><a href="weather/old-injuries/"><strong>Old injuries</strong><span>Low pressure, humidity, cold</span></a></li>
+      <li><a href="weather/sinus-pressure/"><strong>Sinus pressure</strong><span>Ozone and fine particles more than pressure</span></a></li>
+      <li><a href="weather/asthma-copd-breathing/"><strong>Breathing (asthma, COPD)</strong><span>Air quality, cold dry air, heat, thunderstorms</span></a></li>
+      <li><a href="weather/raynauds-cold-fingers-toes/"><strong>Cold fingers &amp; toes (Raynaud's)</strong><span>Cold, wind chill, sudden drops</span></a></li>
+      <li><a href="weather/heat-sensitivity-ms/"><strong>Heat sensitivity (e.g. MS)</strong><span>Heat, humidity, strong sun</span></a></li>
+      <li><a href="weather/ear-pressure-vertigo/"><strong>Ear pressure &amp; vertigo</strong><span>Low or changing pressure, high humidity</span></a></li>
+    </ul>
+    <p class="fine">How Ya Feels? is a personal journal, not a medical device. It doesn't diagnose or treat anything. Always consult your doctor before making health decisions.</p>
+  </section>
+
+  <section id="private">
+    <div class="panel">
+      <div>
+        <h2>Stays on this phone.</h2>
+        <p>Your logs stay on your phone. The model that learns you runs there too. To fetch the weather, the app sends only your rough area, about 1 km. Settings shows exactly what left your phone.</p>
+        <p><a href="privacy/">Read the privacy policy</a></p>
+      </div>
+      <ul class="checks">
+        <li>Data stored on this phone</li>
+        <li>Model runs on this phone</li>
+        <li>No account</li>
+        <li>No tracking</li>
+        <li>We never sell your data</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="panel">
+      <div>
+        <h2>Say it without explaining.</h2>
+        <p>Send the people who count on you a card. You see it first and can change the words. Only the card goes: no place, no health details. Nothing is sent unless you tap Share.</p>
+      </div>
+      <div class="card-demo" role="img" aria-label="Example share card: Weather's turning Thursday afternoon. I might be running slow.">
+        <p class="kicker">Heads up</p>
+        <p class="big">Weather's turning Thursday afternoon.</p>
+        <p>I might be running slow.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>Questions</h2>
+    <details><summary>What does How Ya Feels? do?</summary><p>You tap once when something aches. The app saves the weather at that moment. After about five taps it starts learning which weather goes with your rough days, and gives you a heads-up 2 to 24 hours before weather like that comes back.</p></details>
+    <details><summary>Which conditions is it for?</summary><p>Anything the weather gets into for you. Pick as many as fit from the list above, or type your own. It is a personal journal, not a medical device.</p></details>
+    <details><summary>Does my data leave my phone?</summary><p>Your logs, check-ins and the model stay on your phone. To fetch the weather, the app sends your rough area (about 1 km) to the Open-Meteo weather service. No account, no ads, no tracking, and we never sell your data.</p></details>
+    <details><summary>Do I need a watch or wearable?</summary><p>No. Your taps are the data. If you allow it, the app also reads your iPhone's barometer while it's open.</p></details>
+    <details><summary>How much does it cost?</summary><p>It's free, with no ads. It's coming soon to iPhone and iPad.</p></details>
+    <p class="fine">More answers on the <a href="support/">support page</a>.</p>
+  </section>
+
+  <section class="closing center">
+    <h2>Open it and go.</h2>
+    <p class="soon">Coming soon to iPhone and iPad</p>
+  </section>
 </main>
+
 <footer>
-<div class="horizon" aria-hidden="true"></div>
-<p>Always consult your doctor before making health decisions.</p>
-<p><a href="./">Home</a> &middot; <a href="support/">Support</a> &middot; <a href="privacy/">Privacy policy</a></p>
-<p>&copy; 2026 TXNMST LLC</p>
+  <div class="horizon" aria-hidden="true"></div>
+  <p>Not a medical device. Always consult your doctor before making health decisions.</p>
+  <p><a href="support/">Support</a> &middot; <a href="privacy/">Privacy policy</a> &middot; <a href="weather/">Weather and your body</a> &middot; <a href="help/">Help home</a></p>
+  <p>&copy; 2026 TXNMST LLC</p>
 </footer>
 </body>
 </html>
