@@ -1,0 +1,133 @@
+/* How Ya Feels? marketing home page (direction B, "Feel it coming", Dec 2026).
+   Builds on site.css (fonts, palette, footer). The page is a night sky in light and dark mode alike:
+   the brand story is the sun coming up over the horizon. Every text color below is checked
+   against the darkest background it sits on (ratios in comments). No scripts, no outside hosts. */
+
+.mk { --mk-bg: #05050D; --mk-panel: #141F38; --mk-ink: #F2EBD9; --mk-soft: #C9D3E0; --mk-muted: #B9B2A2;
+      --mk-rule: #26304A; background: var(--mk-bg); color: var(--mk-ink); color-scheme: dark; }
+.mk a { color: var(--orange); }                 /* 8.4:1 on night, 6.7:1 on navy */
+.mk a:hover { color: var(--gold); }
+.mk h1, .mk h2, .mk h3 { color: var(--mk-ink); }
+
+/* Skip link for keyboard users. */
+.skip { position: absolute; left: -999px; top: 0.5rem; background: var(--gold); color: var(--night) !important;
+        padding: 0.5rem 1rem; border-radius: 8px; z-index: 10; font-weight: 700; }
+.skip:focus { left: 0.5rem; }
+
+/* Top bar */
+.mk-nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+          max-width: 1180px; margin: 0 auto; padding: 1rem 1.25rem; }
+.mk-nav .logo { width: 150px; height: auto; display: block; }
+.mk-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0; padding: 0; font-size: 0.95rem; }
+.mk-nav ul a { color: var(--mk-ink); text-decoration: none; display: inline-block; padding: 0.6rem 0; }
+.mk-nav ul a:hover { color: var(--gold); text-decoration: underline; }
+
+/* Hero: night to sunset, the sun resting on a square-cut horizon line. */
+.hero { position: relative; overflow: hidden; text-align: center;
+        background: linear-gradient(180deg, #05050D 0%, #141F38 42%, #5A2F3E 74%, #C9472E 100%);
+        padding: 2.5rem 1.25rem 0; }
+.hero h1 { font-size: clamp(3rem, 10vw, 8rem); line-height: 1; margin: 0.5rem 0 1.25rem; letter-spacing: 0; }
+.hero .lede { font-size: clamp(1.1rem, 2.2vw, 1.45rem); max-width: 40rem; margin: 0 auto; color: var(--mk-soft); } /* 11.6:1 on navy */
+.soon { display: inline-block; margin: 1.75rem 0 0; padding: 0.85rem 1.5rem; border-radius: 14px; min-height: 44px;
+        background: var(--gold); color: var(--night); font-weight: 700; }               /* 12.9:1 */
+.soon-note { display: block; margin-top: 0.6rem; font-size: 0.95rem; color: var(--mk-soft); }
+
+.notice { display: flex; gap: 0.85rem; align-items: flex-start; text-align: left; max-width: 30rem;
+          margin: 2.5rem auto 0; padding: 0.95rem 1.1rem; border-radius: 22px;
+          background: rgba(5, 5, 13, 0.55); border: 1px solid rgba(242, 235, 217, 0.28);
+          backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.notice .icon { flex: none; width: 2.5rem; height: 2.5rem; border-radius: 10px; object-fit: cover; }
+.notice p { margin: 0; font-size: 1rem; line-height: 1.4; }
+.notice .who { display: flex; justify-content: space-between; gap: 1rem; font-weight: 700; }
+.notice .when { font-weight: 400; color: var(--mk-soft); font-size: 0.85rem; }
+
+.horizon-scene { position: relative; height: clamp(150px, 26vw, 260px); margin-top: 2rem; }
+.horizon-scene .sun { position: absolute; left: 50%; bottom: 8px; width: clamp(280px, 52vw, 520px); aspect-ratio: 2 / 1;
+                      transform: translateX(-50%); border-radius: 999px 999px 0 0;
+                      background: linear-gradient(180deg, var(--gold), var(--coral)); }
+.horizon-scene .line { position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: var(--steel); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .horizon-scene .sun { animation: rise 1.6s cubic-bezier(.2, .7, .2, 1) both; }
+  @keyframes rise { from { transform: translate(-50%, 45%); } to { transform: translate(-50%, 0); } }
+}
+
+/* Sections */
+.mk main { max-width: 1180px; padding: 0 1.25rem; }
+.mk section { padding: clamp(3rem, 7vw, 5.5rem) 0 0; }
+.mk h2 { font-size: clamp(2rem, 4.5vw, 3.25rem); margin: 0 0 0.75rem; }
+.mk .intro { color: var(--mk-soft); font-size: 1.15rem; max-width: 44rem; margin: 0 0 2rem; }
+.center { text-align: center; }
+.center .intro { margin-left: auto; margin-right: auto; }
+
+.steps { text-align: left; list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem;
+         grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.steps li { border-top: 4px solid var(--steel); padding-top: 1rem; }
+.steps li:nth-child(1) { border-color: var(--gold); }
+.steps li:nth-child(2) { border-color: var(--orange); }
+.steps li:nth-child(3) { border-color: var(--coral); }
+.steps h3 { font-size: 1.5rem; margin: 0 0 0.35rem; }
+.steps p { margin: 0; color: var(--mk-muted); }                                        /* 9.3:1 */
+
+.panel { background: var(--mk-panel); border-radius: 28px; padding: clamp(1.5rem, 4vw, 3.5rem);
+         display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items: center; }
+.panel h2 { margin-top: 0; }
+.panel p { color: var(--mk-soft); margin: 0 0 1rem; }
+
+/* Outlook bars, a drawing of the few-days outlook (not data). */
+.outlook { display: flex; gap: 0.6rem; align-items: flex-end; height: 200px; margin: 0; padding: 0; list-style: none; }
+.outlook li { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 0.4rem; height: 100%;
+              font-size: 0.85rem; color: var(--mk-muted); }
+.outlook span { display: block; width: 100%; border-radius: 8px 8px 0 0; background: var(--steel); }
+.outlook .h30 { height: 30%; } .outlook .h45 { height: 45%; } .outlook .h88 { height: 88%; }
+.outlook .h62 { height: 62%; } .outlook .h25 { height: 25%; }
+.outlook .warm span { background: var(--orange); }
+.outlook .hot span { background: var(--coral); }
+
+/* Conditions grid: each links to its research page on the support side. */
+.conds-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem;
+              grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.conds-grid a { display: block; height: 100%; box-sizing: border-box; padding: 1rem 1.1rem; border-radius: 16px;
+                background: var(--mk-panel); border: 1px solid var(--mk-rule); text-decoration: none; color: var(--mk-ink); }
+.conds-grid a:hover, .conds-grid a:focus-visible { border-color: var(--orange); }
+.conds-grid strong { display: block; font-size: 1.1rem; color: var(--gold); }            /* 9.6:1 on navy */
+.conds-grid span { display: block; margin-top: 0.25rem; font-size: 0.95rem; color: var(--mk-soft); }
+.fine { font-size: 0.95rem; color: var(--mk-muted); margin-top: 1.25rem; }
+
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; font-size: 1.15rem; }
+.checks li::before { content: "\2713"; color: var(--gold); font-weight: 700; margin-right: 0.6rem; }
+
+.card-demo { max-width: 22rem; margin: 0 auto; padding: 1.5rem; border-radius: 22px;
+             background: linear-gradient(180deg, #141F38, #05050D); border: 1px solid var(--mk-rule); }
+.card-demo .kicker { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 0; }
+.card-demo .big { font-family: "Source Sans 3", -apple-system, sans-serif; font-weight: 900; font-size: 1.8rem; line-height: 1.1; margin: 0.5rem 0; }
+.card-demo p { color: var(--mk-soft); margin: 0; }
+
+.faq { max-width: 48rem; }
+.faq details { border-top: 1px solid var(--mk-rule); padding: 0.9rem 0; }
+.faq details:last-child { border-bottom: 1px solid var(--mk-rule); }
+.faq summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; min-height: 44px; display: flex; align-items: center; }
+.faq summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; border-radius: 4px; }
+.faq details p { color: var(--mk-soft); margin: 0.5rem 0 0.25rem; }
+
+.closing { padding-bottom: 1rem; }
+.closing h2 { font-size: clamp(2.5rem, 7vw, 5rem); }
+
+.mk footer { max-width: 1180px; border-top: 1px solid var(--mk-rule); padding-top: 2rem; margin-top: 4rem; color: var(--mk-muted); }
+.mk footer a { color: var(--mk-muted); }
+.mk footer a:hover { color: var(--gold); }
+
+@media print {
+  .mk, .hero { background: #fff; color: #000; }
+  .horizon-scene, .notice, .skip { display: none; }
+}
+
+.faq summary::after { content: "+"; margin-left: auto; padding-left: 1rem; color: var(--gold); font-size: 1.4rem; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq summary::-webkit-details-marker { display: none; }
+
+@media (max-width: 600px) {
+  .mk-nav { justify-content: center; }
+  .mk-nav .logo { width: 130px; }
+  .mk-nav ul { justify-content: center; gap: 0 1rem; font-size: 0.9rem; }
+}
