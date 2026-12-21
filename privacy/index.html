@@ -34,7 +34,7 @@
 <h2 id="on-device">What stays on your device</h2>
 <ul>
   <li><strong>Pain logs</strong> you record are stored only on your device. Each log holds the time, where you were and the weather at that moment, such as pressure, temperature and humidity. When you log while looking at a place more than 25 km from where your phone is, the app asks which place the log is for. If you pick that other place, the log holds its location and weather, notes that you chose it, and keeps no record of where your phone was.</li>
-  <li><strong>Your exact place, if you allow it.</strong> When you allow Precise Location, each log keeps the exact place your phone was, how exact the reading is and the height. The app also keeps one place for each day you open it, for up to 2 years, so your logs can be compared with where you spend your days. Together these can show where you live, work or get care, so they are stored only on your device, with the strongest file protection. If you turn off Precise Location, iOS gives the app only an approximate place, often several kilometers off, and that is what new logs and days keep.</li>
+  <li><strong>Your exact place, if you allow it.</strong> When you allow Precise Location, each log keeps the exact place your phone was, how exact the reading is and the height. The app also keeps each separate place where you open it during a day, with the time, for up to 2 years, so your logs can be compared with where you spend your days. It works out on your device whether some places go with more rough days than the weather explains; the forecast doesn't use that yet. The app never follows your location while it's closed. Together these can show where you live, work or get care, so they are stored only on your device, with the strongest file protection. If you turn off Precise Location, iOS gives the app only an approximate place, often several kilometers off, and that is what new logs and days keep.</li>
   <li><strong>Daily check-ins</strong> (optional: whether you felt good, mild or bad that day) are stored only on your device.</li>
   <li><strong>Which one it was</strong> (optional): if you picked two or more conditions, the app can ask "Which one?" after a log or a rough-day check-in, and you can tap the ones it was about or skip it. If you picked one, the app notes that one by itself. This is stored only on your device, inside that log or check-in, and you can change or clear it in History. It is deleted, kept in Recently Deleted and backed up exactly like the log it belongs to.</li>
   <li><strong>Your conditions</strong> (optional: what the weather tends to set off for you, such as joint pain, migraines or sinus pressure), picked during setup or in Settings, then My Conditions, are stored only on your device. If you pick "Something else", you can type a name for it (up to 40 characters); that name is stored with them and is deleted if you unpick "Something else". You can change or clear all of this there at any time. If you pick none, nothing is stored. <strong>Why we ask:</strong> your picks set where your own forecast starts (for example, people with joint pain tend to notice cold, damp weather and falling pressure, and people with migraines tend to notice warmth and quick pressure drops), until your own logs take over. That happens on your phone. If you turn on <a href="#weekly-totals">Weekly totals</a>, a yes or no for each is included, with no ID.</li>
@@ -49,7 +49,7 @@
 <h2 id="encryption">Encryption</h2>
 <p>Everything the app keeps is stored on this phone and protected by iOS file encryption (AES-256), using the strongest protection class that still lets the app work.</p>
 <ul>
-  <li><strong>Pain logs with their places, the place kept for each day, daily check-ins, your conditions, saved places, your heads-up history and past calls</strong> use iOS's strongest file protection ("complete protection"). This data can't be read again until you unlock your phone.</li>
+  <li><strong>Pain logs with their places, the places kept for each day, daily check-ins, your conditions, saved places, your heads-up history and past calls</strong> use iOS's strongest file protection ("complete protection"). This data can't be read again until you unlock your phone.</li>
   <li><strong>Weather history</strong> uses the protection class that becomes readable after the first unlock following a restart. This lets the app add past weather while your phone is locked. It holds weather readings and rough locations, but no logs or check-in answers.</li>
   <li><strong>The last forecast</strong> uses the same class as weather history, so a background refresh can save it while your phone is locked. It sits with the app's temporary files, so it is never included in backups, and iOS may remove it when storage runs low. It holds a forecast and a rough location, but no logs or check-in answers.</li>
   <li><strong>Your pattern summary</strong> (the numbers the app's model learned, for <a href="#background">background refresh</a>) uses the same class as weather history, so heads-ups can be worked out while your phone is locked. It holds no logs or check-in answers.</li>
@@ -65,7 +65,7 @@
 </ul>
 
 <h2 id="backups">Backups</h2>
-<p>If you back up your device to iCloud or a computer, iOS includes the app's data in that backup, so you keep your history on a new device. That covers pain logs with their exact places, the place kept for each day, check-ins, your conditions, weather history, saved places, past calls and your pattern summary.</p>
+<p>If you back up your device to iCloud or a computer, iOS includes the app's data in that backup, so you keep your history on a new device. That covers pain logs with their exact places, the places kept for each day, check-ins, your conditions, weather history, saved places, past calls and your pattern summary.</p>
 <p>You can turn this off in the app: Settings, then <strong>Include my logs in iPhone backups</strong> (on by default). With it off, those files stay only on this phone: if you lose or replace the phone, your history doesn't come with you. Check-in answers waiting from the lock screen are never backed up.</p>
 <p>Backups are controlled by you and Apple, not by us. iCloud backups are end-to-end encrypted only if you turn on Advanced Data Protection. Computer backups are encrypted only if you choose "Encrypt local backup".</p>
 <p>Apple's backup encryption protects some keys with public-key cryptography, the kind a future large quantum computer might be able to break (see <a href="https://support.apple.com/guide/security/welcome/web">Apple Platform Security</a>). For the strongest protection of your logs, turn the backup setting off.</p>
@@ -161,7 +161,7 @@
   <li>your pain logs: the time, the weather then, the exact place and its height, the phone barometer's readings, which of your conditions each log was for, if you said, and the Appearance and Feels button design on screen when you tapped</li>
   <li>your check-ins (with which one a rough day was about, if you said), and Past Calls with your ratings</li>
   <li>the conditions you picked and the stored weather hours (without places)</li>
-  <li>the exact place you opened the app on each day you used it, and the height of your Home place</li>
+  <li>each exact place where you opened the app on each day, with the time, and the height of your Home place</li>
   <li>the days you used the app, how many times Home was shown each day in each Appearance and Feels button design (counted only while this is on, and kept on your phone for 90 days), and the forecast model's settings</li>
   <li>the app version, your time zone, and a random tester ID made when you opted in</li>
 </ul>
@@ -186,8 +186,8 @@
 <h2 id="deleting">Deleting your data</h2>
 <p>Go to Settings, then Delete My Data. You can choose any of these:</p>
 <ul>
-  <li><strong>Pain logs</strong>, with their places, the place kept for each day, your check-ins (including answers still waiting from the lock screen), your conditions, weather history, your personal pattern, alerts, your heads-up history and past calls with your ratings</li>
-  <li><strong>Saved places</strong>, which also removes the place kept for each day (logs keep theirs)</li>
+  <li><strong>Pain logs</strong>, with their places, the places kept for each day, your check-ins (including answers still waiting from the lock screen), your conditions, weather history, your personal pattern, alerts, your heads-up history and past calls with your ratings</li>
+  <li><strong>Saved places</strong>, which also removes the places kept for each day (logs keep theirs)</li>
   <li><strong>Settings</strong></li>
   <li><strong>Cached weather</strong>, which also removes the weather history and the last forecast</li>
 </ul>
@@ -200,7 +200,7 @@
   <li>After 30 days the app erases them automatically.</li>
   <li>To erase them sooner, turn on <strong>Delete permanently now</strong> when you delete, or choose <strong>Delete Now</strong> or <strong>Empty Recently Deleted</strong> there at any time.</li>
 </ul>
-<p>Everything else you choose (saved places, the place kept for each day, settings, cached weather, weather history and your heads-up history) is removed from your device right away.</p>
+<p>Everything else you choose (saved places, the places kept for each day, settings, cached weather, weather history and your heads-up history) is removed from your device right away.</p>
 <p><strong>Learn Fresh From Today</strong> (Settings) never deletes anything: it only tells the app to learn your pattern from new logs, and you can switch back to all your logs any time.</p>
 <p>Deleting the app also removes all of its data from your device. Copies in an earlier iCloud or computer backup remain until that backup is replaced or deleted.</p>
 
