@@ -41,15 +41,18 @@
 .notice .who { display: flex; justify-content: space-between; gap: 1rem; font-weight: 700; }
 .notice .when { font-weight: 400; color: var(--mk-soft); font-size: 0.85rem; }
 
-.horizon-scene { position: relative; height: clamp(150px, 26vw, 260px); margin-top: 2rem; }
+/* The scene is exactly sun + horizon tall and clips, so the sun can start fully below the horizon
+   and rise until the whole half-disc shows. Sun height = width / 2 = clamp(140px, 26vw, 260px). */
+.horizon-scene { position: relative; height: calc(clamp(280px, 52vw, 520px) / 2 + 8px); margin-top: 2rem; overflow: hidden; }
 .horizon-scene .sun { position: absolute; left: 50%; bottom: 8px; width: clamp(280px, 52vw, 520px); aspect-ratio: 2 / 1;
                       transform: translateX(-50%); border-radius: 999px 999px 0 0;
                       background: linear-gradient(180deg, var(--gold), var(--coral)); }
 .horizon-scene .line { position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: var(--steel); }
 
 @media (prefers-reduced-motion: no-preference) {
-  .horizon-scene .sun { animation: rise 1.6s cubic-bezier(.2, .7, .2, 1) both; }
-  @keyframes rise { from { transform: translate(-50%, 45%); } to { transform: translate(-50%, 0); } }
+  /* Starts fully hidden under the horizon (100% of its own height down) and rises to the full half-disc. */
+  .horizon-scene .sun { animation: rise 2.2s cubic-bezier(.25, .6, .25, 1) 0.2s both; }
+  @keyframes rise { from { transform: translate(-50%, 100%); } to { transform: translate(-50%, 0); } }
 }
 
 /* Sections */
