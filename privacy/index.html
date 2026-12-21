@@ -25,6 +25,7 @@
   <li>Your logs and check-ins themselves never leave this phone. No server of ours could receive them. The conditions you pick stay here too, except as a yes or no in Weekly totals, and only if you turn that on. Each report goes with no ID, and we keep only totals across everyone. The one exception: if you turn on Help improve forecasts, the app sends us an encrypted copy of all of it about once a day, until you turn it off (see <a href="#beta">Help improve forecasts</a>).</li>
   <li>What the app sends out: your rough area (about 1 km) to our weather relay, which passes it to the Open-Meteo weather service, and Apple's own lookup for place names. Later, and only if you turn it on, a few weekly yes-or-no totals. And only if you turn on Help improve forecasts, an encrypted copy of your data.</li>
   <li>No ads, no third-party SDKs, no tracking. Weekly totals is coming in a later update, and it will be off unless you turn it on (see <a href="#weekly-totals">Weekly totals</a>).</li>
+  <li>No microphone, no camera, no contacts, ever. The app cannot see your photos. It can only add a card to them, and only when you choose Save Image (see <a href="#phone-access">What the app can reach on your phone</a>).</li>
   <li>Delete anything, any time: Settings, then Delete My Data. Deleted logs wait 30 days on your phone in case you change your mind, unless you erase them right away.</li>
 </ul>
 </div>
@@ -108,6 +109,29 @@
 </ul>
 <p>You can turn it off in iOS Settings, then General, then Background App Refresh. Heads-ups then update only when you open the app.</p>
 
+<h2 id="phone-access">What the app can reach on your phone</h2>
+<p>iOS decides what an app may reach, and an app can only ask for a kind of access it has declared to Apple in advance. How Ya Feels? can ask you for four things and no others:</p>
+<ul>
+  <li><strong>Location</strong>, while you're using the app, for the weather where you are (see <a href="#location">Location</a>).</li>
+  <li><strong>Motion &amp; Fitness</strong>, for the phone's barometer and nothing else (see <a href="#motion">Motion &amp; Fitness</a>).</li>
+  <li><strong>Notifications</strong>, for heads-ups and the optional check-in (see <a href="#notifications">Notifications</a>).</li>
+  <li><strong>Adding to Photos</strong>, only if you choose Save Image on a card (see below).</li>
+</ul>
+<p>You can say no to any of them, or change your answer later in iOS Settings, and the rest of the app keeps working.</p>
+<p><strong>Never the microphone.</strong> The app plays a short sound when you tap Feels, and that is all it does with sound. It never listens and never records. Its audio is set up so that it can only play, it has no recording or speech-recognition code, and it has not declared microphone use to Apple, so iOS will not let it use the microphone and it cannot even ask you.</p>
+<p>The sound stays quiet when your device is on silent, plays alongside your music without stopping it, and can be turned off in Settings, under Feels sound. If Migraine is one of your conditions, the sound is a single mild click in place of your Appearance's own sound. Someone near you could hear that difference. Nothing is saved or sent because of it, and you can turn the sound off if you'd rather have none.</p>
+<p><strong>Never the camera.</strong> The app has no camera code and has not declared camera use to Apple. It draws the QR code on a card itself, and it never scans one.</p>
+<p><strong>Never your contacts.</strong> The app has no contacts code and has not declared contacts use to Apple. When you send a card, you choose the person inside Messages, Mail or whichever app you pick. iOS shows that screen, not us. The app learns only whether you finished sharing, never where the card went or who got it. The share screen leaves out "Assign to Contact".</p>
+<p><strong>Photos: adding only, never reading.</strong> The share screen for a card includes iOS's own Save Image. The first time you pick it, iOS asks whether the app may add to your photos. This is the add-only kind of Photos access:</p>
+<ul>
+  <li>The app can add that one card to your photos, and only at the moment you pick Save Image.</li>
+  <li>The app can never see, read, change or delete anything in your photos, including a card it added. It has not declared the kind of access that reads photos, so iOS will not let it and it cannot ask you.</li>
+  <li>iOS does the saving. The app has no code of its own that opens your photo library, and it never adds a picture by itself.</li>
+  <li>The saved card is the same picture you would send, exactly as you saw it before saving. No location or camera information is stored in the file.</li>
+  <li>Once saved, the card is an ordinary picture in Photos. It stays until you delete it there. Delete My Data in the app cannot remove it, because the app cannot reach your photos. If you use iCloud Photos, Apple stores and syncs it like any other picture, under your iCloud settings.</li>
+  <li>If you say no, or turn it off later in iOS Settings, nothing else changes. You can still send a card any other way.</li>
+</ul>
+
 <!-- Later releases add sections here, above "What we don't do". -->
 
 <h2 id="sharing">Sharing cards</h2>
@@ -116,6 +140,7 @@
   <li>Cards are drawn on your phone. Nothing is sent unless you tap Share and pick where it goes, such as Messages. The app itself sends nothing to us or anyone else.</li>
   <li>You see the card before it goes, and you can change the words. Unless you add them yourself, a card has no place, no health condition, no percentages and no weather readings: just a rough time (such as "Thursday afternoon") and the app's name and web address.</li>
   <li>The card is a plain image with no location or camera information stored in it.</li>
+  <li>The share screen includes iOS's own Save Image. If you pick it, iOS adds the card to your photos. The app can add that one picture and can never see your photos (see <a href="#phone-access">What the app can reach on your phone</a>).</li>
   <li>While the share screen is open, the card is kept as a temporary file in the app's private storage, so apps like Messages, Mail, WhatsApp, Signal and Telegram can take it. The file is deleted as soon as you finish or cancel.</li>
   <li>Once you send a card, the app you sent it through handles it under its own privacy policy.</li>
   <li>Every card shows the app's name, a short web address and a QR code for it. They lead to a small page on this site (<a href="https://www.howyafeels.com/get/">/get/</a>) that sends you on to the App Store, or says the app is coming soon before it's out. The link carries a short label naming the kind of card (for example <code>ct=heads-up</code>), which that page passes on to Apple so it can count, in total, how many people came from each kind of card. It never identifies you or the person you sent it to. The page has no analytics and sets no cookies. Like every page on this site, it is stored on GitHub Pages and delivered through Cloudflare, so Cloudflare sees the IP address of whoever opens it (the person you sent the card to, or anyone who scans the code), as any website host does, and GitHub may see Cloudflare's request for the page. Neither gets your logs or anything from the app.</li>
@@ -174,6 +199,7 @@
   <li>No advertising SDKs, no third-party analytics and no tracking SDKs, and no tracking across other apps or websites. Our own optional <a href="#weekly-totals">Weekly totals</a> and <a href="#beta">Help improve forecasts</a> are the only measurement, and they run on our own server.</li>
   <li>We do not sell or share your data.</li>
   <li>The app does not read from or write to Apple Health.</li>
+  <li>The app never uses the microphone or the camera, never opens your contacts, and never reads your photos (see <a href="#phone-access">What the app can reach on your phone</a>).</li>
 </ul>
 
 <h2 id="website">This website</h2>
