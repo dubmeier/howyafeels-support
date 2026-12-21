@@ -7,3 +7,11 @@ Public-facing support and privacy page for How Ya Feels? app
 - `/help/` is the support home. Support, privacy, weather and get-the-app pages link "Home" to `/help/`, never to `/`: the support side does not link to marketing (decision 2026-12-19).
 - `/weather/` research pages may name conditions; so may the marketing page's "What it's for" list and its JSON-LD (decision 2026-12-19, for search and AI answers).
 - Every page keeps the strict CSP: no inline `style=` attributes, no outside hosts.
+
+## Hosting
+
+- Served at **https://www.howyafeels.com/** by a Cloudflare Worker that fetches these pages from GitHub Pages (`dubmeier.github.io/howyafeels-support/`) and caches them. There is no custom domain on GitHub Pages on purpose: GitHub's certificate renewal for a custom domain is fragile behind Cloudflare. Don't add a `CNAME` file.
+- Edits go live on www within about 5 minutes of the Pages deploy (the Worker re-checks each page after 5 minutes). If GitHub is down, the Worker serves its last good copy.
+- The github.io address keeps working too; every page's canonical tag names www.
+- Worker code, deploy and rollback: `site-proxy/` in dubmeier/howyafeels.
+- Absolute URLs (canonical, Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, `llms.txt`) use `https://www.howyafeels.com/`. Links between pages stay relative.
