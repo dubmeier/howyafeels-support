@@ -4,6 +4,7 @@ Public-facing support and privacy page for How Ya Feels? app
 ## Layout
 
 - `/` is the marketing home page (`index.html`, styles in `assets/marketing.css`). It links to the support side.
+- `/science/` is the customer-facing selection of weather and pain research. It belongs to the marketing side. Its sources come from the private library in dubmeier/howyafeels (`docs/research/library/`), which has a check that the two match.
 - `/help/` is the support home. Support, privacy, weather and get-the-app pages link "Home" to `/help/`, never to `/`: the support side does not link to marketing (decision 2026-12-19).
 - `/weather/` research pages may name conditions; so may the marketing page's "What it's for" list and its JSON-LD (decision 2026-12-19, for search and AI answers).
 - Internal research (influencer lists, market sizing) is NOT kept here: this repo is public. It lives in the private app repo under `docs/research/` (decision 2026-12-20).
