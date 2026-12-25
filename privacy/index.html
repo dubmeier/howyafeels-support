@@ -23,7 +23,7 @@
 <ul>
   <li>No account. No sign-in, email or name.</li>
   <li>Your logs and check-ins themselves never leave this phone. No server of ours could receive them. The conditions you pick stay here too, except as a yes or no in Weekly totals, and only if you turn that on. Each report goes with no ID, and we keep only totals across everyone. The one exception: if you turn on Help improve forecasts, the app sends us an encrypted copy of all of it about once a day, until you turn it off (see <a href="#beta">Help improve forecasts</a>).</li>
-  <li>What the app sends out: your rough area (about 1 km) to our weather relay, which passes it to the Open-Meteo weather service and, in the US, to the National Weather Service for official alerts, and Apple's own lookup for place names. Later, and only if you turn it on, a few weekly yes-or-no totals. And only if you turn on Help improve forecasts, an encrypted copy of your data.</li>
+  <li>What the app sends out: your rough area (about 1 km) to our weather relay, which passes it to the Open-Meteo weather service and, in the US, to the National Weather Service for official alerts, and Apple's own lookup for place names. The weather map also asks Apple Maps for the area it shows. Later, and only if you turn it on, a few weekly yes-or-no totals. And only if you turn on Help improve forecasts, an encrypted copy of your data.</li>
   <li>No ads, no third-party SDKs, no tracking. Weekly totals is coming in a later update, and it will be off unless you turn it on (see <a href="#weekly-totals">Weekly totals</a>).</li>
   <li>No microphone, no camera, no contacts, ever. The app cannot see your photos. It can only add a card to them, and only when you choose Save Image (see <a href="#phone-access">What the app can reach on your phone</a>).</li>
   <li>Delete anything, any time: Settings, then Delete My Data. Deleted logs wait 30 days on your phone in case you change your mind, unless you erase them right away.</li>
@@ -78,6 +78,12 @@
 <p>Our relay keeps no logs of requests. To limit how often one connection can ask, it keeps a short-lived count under a scrambled form of the IP address, in memory only and never saved. Cloudflare, which runs the relay for us, sees your IP address, as the host of any website does, and handles it under its own <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</p>
 <p>Open-Meteo sees the relay's address and the rounded location, not your IP address. It handles requests under its own <a href="https://open-meteo.com/en/terms">terms and privacy policy</a>. Its terms say its server logs are deleted after 90 days. Because a rounded location leaves your phone, the app's App Store privacy label lists <strong>Coarse Location</strong>, used for app functionality only, not linked to you and not used for tracking. Your exact place stays on your phone, unless you turn on <a href="#beta">Help improve forecasts</a>. (The label also lists Health and Product Interaction, for the optional <a href="#weekly-totals">Weekly totals</a>.)</p>
 <p>To show a place name (such as "Portland, OR") and to search for cities, the app uses Apple's built-in geocoding service, which Apple handles under its own privacy policy.</p>
+<p><strong>The weather map.</strong> When the map on Forecast or the full-screen map is on screen, two things are fetched:</p>
+<ul>
+  <li>Its background (coastlines, roads and place names) is Apple Maps, built into iOS. Apple receives the area the map shows and your IP address, and handles them under its own privacy policy. The map opens centred on the place you're viewing, rounded to about 1 km. It never shows or sends your exact place.</li>
+  <li>Its weather colors come from our map server at maps.howyafeels.com, which reads open data that Open-Meteo publishes. The app asks for squares about 2,000 miles wide and sends no coordinates. The map server keeps no logs, limits requests the same way as our relay, and also runs on Cloudflare.</li>
+</ul>
+<p>The map's colors are kept in the app's memory only. Apple's map may keep pictures of areas in its own cache on your phone.</p>
 <p>You can turn off location access at any time in iOS Settings and pick a city by hand instead.</p>
 
 <h2 id="what-left">What left your phone</h2>
@@ -85,6 +91,7 @@
 <ul>
   <li><strong>Weather requests (through our relay to Open-Meteo, or to the National Weather Service for official US alerts):</strong> the time, the kind of request and the rounded location that was sent.</li>
   <li><strong>Place-name lookups with Apple:</strong> the time only.</li>
+  <li><strong>The weather map:</strong> when a map was opened, with one line for Apple's background and one for our map server's colors.</li>
   <li><strong>Weekly totals</strong>, if you turned them on: the time and where they went. Every answer that was sent is listed under <strong>Sent totals</strong> (see <a href="#weekly-totals">Weekly totals</a>).</li>
 </ul>
 <p>The list is kept in the app's memory only. It is never saved to a file and never includes your IP address or any device identifier. It is gone when the app closes or when you use Delete My Data.</p>
