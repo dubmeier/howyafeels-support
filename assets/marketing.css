@@ -144,3 +144,17 @@
   .ci { transition: transform .25s cubic-bezier(.3, 1.6, .5, 1); }
   .conds-grid a:hover .ci, .conds-grid a:focus-visible .ci { transform: rotate(-10deg) scale(1.15); }
 }
+
+/* The science page: findings with their source under each. */
+.science .top { padding-top: clamp(2rem, 5vw, 3.5rem); }
+.science h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.02; max-width: 16ch; margin: 0 0 1.25rem; }
+.findings { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 2rem 2.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.findings li { border-top: 4px solid var(--steel); padding-top: 1rem; margin: 0; }
+.findings .fig { font-family: "Source Sans 3", -apple-system, sans-serif; font-weight: 900; font-size: 2.75rem; line-height: 1;
+                 color: var(--gold); margin: 0; }
+.findings h3 { font-size: 1.25rem; margin: 0.35rem 0 0.5rem; }
+.findings p { margin: 0 0 0.6rem; color: var(--mk-soft); }
+.findings .cite { font-size: 0.95rem; }
+.science .panel { align-items: start; }
+.science .panel h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); }
