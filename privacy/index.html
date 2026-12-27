@@ -103,7 +103,7 @@
 <p>To show a place name (such as "Portland, OR") and to search for cities, the app uses Apple's built-in geocoding service, which Apple handles under its own privacy policy.</p>
 <p><strong>The weather map.</strong> When a weather map is on screen (on Forecast, on a weather detail screen, or full screen), two things are fetched:</p>
 <ul>
-  <li>Its background (coastlines, roads and place names) is Apple Maps, built into iOS. Apple receives the area the map shows and your IP address, and handles them under its own privacy policy. The map opens centred on the place you're viewing, rounded to about 1 km. It never shows or sends your exact place.</li>
+  <li>Its background (coastlines, roads and place names) is Apple Maps, built into iOS. Apple receives the area the map shows and your IP address, and handles them under its own privacy policy. The map opens centred on the place you're viewing, rounded to about 1 km. If location is on, the arrow button on the full-screen map goes to where you are, also rounded to about 1 km. The map never shows or sends your exact place.</li>
   <li>Its weather colors come from our map server at maps.howyafeels.com, which reads open data that Open-Meteo publishes. The app asks for squares about 2,000 miles wide and sends no coordinates. The map server keeps no logs, limits requests the same way as our relay, and also runs on Cloudflare.</li>
 </ul>
 <p>The map's colors are kept in the app's memory only. Apple's map may keep pictures of areas in its own cache on your phone.</p>
