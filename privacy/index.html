@@ -109,6 +109,7 @@
   <li>Its weather colors come from our map server at maps.howyafeels.com, which reads open data that Open-Meteo publishes. The app asks for squares about 2,000 miles wide and sends no coordinates. The map server keeps no logs, limits requests the same way as our relay, and also runs on Cloudflare.</li>
 </ul>
 <p>The map's colors are kept in the app's memory only. Apple's map may keep pictures of areas in its own cache on your phone.</p>
+<p><strong>Weather lessons.</strong> Home sometimes offers a short lesson about the weather you are in. When it rains, blows hard or stays clear, the app may ask our map server where the world's highs and lows are, about once an hour. Everyone gets the same small file, and the request says nothing about where you are. In a strong wind, the app may also ask Open-Meteo, through our relay, where the wind comes from, with the same rounded location as the forecast. Everything else a lesson says is worked out on your phone, such as how near the sea is and how your own logs and check-ins compare with past weather. Which lessons you opened is remembered on your phone only, so the same one isn't offered again too soon.</p>
 <p>You can turn off location access at any time in iOS Settings and pick a city by hand instead.</p>
 
 <h2 id="ip-address">How we hide your IP address from the weather services</h2>
@@ -127,6 +128,7 @@
   <li><strong>Weather requests (through our relay to Open-Meteo, or to the National Weather Service for official US alerts):</strong> the time, the kind of request and the rounded location that was sent.</li>
   <li><strong>Place-name lookups with Apple:</strong> the time, and a note that Apple gets an area about 1 km wide or the place you typed or picked. The list doesn't say which place.</li>
   <li><strong>The weather map:</strong> when a map was opened, with one line for Apple's background and one for our map server's colors.</li>
+  <li><strong>Highs and lows of the world</strong> (for a weather lesson on Home): the time of the latest request, and a note that it sends no location.</li>
   <li><strong>Weekly totals</strong>, if you turned them on: the time and where they went. Every answer that was sent is listed under <strong>Sent totals</strong> (see <a href="#weekly-totals">Weekly totals</a>).</li>
   <li><strong>Help improve forecasts</strong>, if you agreed to it: the time each locked file was sent, where it went, and a note that your exact places and times are inside it. A request to delete your files is listed too. That one carries only your random tester ID (see <a href="#beta">Help improve forecasts</a>).</li>
 </ul>
