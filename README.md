@@ -3,14 +3,14 @@ Public-facing support and privacy page for How Ya Feels? app
 
 ## Layout
 
-- `/` is the marketing home page (`index.html`, styles in `assets/marketing.css`). It links to the support side.
+- `/` is the marketing home page (`index.html`, styles in `assets/marketing-5.css`). It links to the support side.
 - `/tour/` shows short clips of the real app (`assets/clips/`, played by `assets/clips.js`). It belongs to the marketing side. The clips are cut from screen recordings, with sound and file details removed. This repo is public, so never add a raw recording. Per Apple's marketing rules: a plain screen with no drawn phone around it, and the words "Sequences shortened".
 - `/science/` is the customer-facing selection of weather and pain research. It belongs to the marketing side. Its sources come from the private library in dubmeier/howyafeels (`docs/research/library/`), which has a check that the two match.
 - `/story/` is how the app came to be, from Dave and Jess. It belongs to the marketing side. Its approved wording and rules are in `AGENTS.md`.
 - `/help/` is the support home. Support, privacy, weather and get-the-app pages link "Home" to `/help/`, never to `/`: the support side does not link to marketing (decision 2026-12-19).
 - `/weather/` research pages may name conditions; so may the marketing page's "What it's for" list and its JSON-LD (decision 2026-12-19, for search and AI answers).
 - Internal research (influencer lists, market sizing) is NOT kept here: this repo is public. It lives in the private app repo under `docs/research/` (decision 2026-12-20).
-- Browsers keep style sheets for a week. After changing `assets/marketing.css`, raise the number in `marketing.css?v=N` on every page that links it, or returning visitors see new pages with old styles.
+- Browsers keep style sheets for a week, and www saves one copy per file name and ignores `?v=N`. So after changing `assets/marketing-5.css`, rename it to the next number (and the one in `assets/marketing.css`) and update every page that links it. Otherwise a visitor can get a new page with old styles for up to a week.
 - Every page keeps the strict CSP: no inline `style=` attributes, no outside hosts.
 
 ## Hosting

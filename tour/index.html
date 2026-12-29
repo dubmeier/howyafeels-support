@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="../assets/site.css">
-<link rel="stylesheet" href="../assets/marketing.css?v=4">
+<link rel="stylesheet" href="../assets/marketing-5.css">
 <script src="../assets/clips.js" defer></script>
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -88,49 +88,10 @@
       <div>
         <h2>Watch it roll in.</h2>
         <p>One storm over San Francisco. Clouds fill the sky, the wind picks up, and heavy rain comes ashore. Then the pressure stops falling and starts to rise.</p>
-        <p>That&rsquo;s four of the app&rsquo;s eight weather maps. Press play in the app to see the next two days, for any place.</p>
-        <button class="eight-open" type="button" popovertarget="eight-maps">See all 8 maps</button>
-      <div class="eight" id="eight-maps" popover role="dialog" aria-labelledby="eight-title">
-        <div class="eight-head">
-          <h2 id="eight-title">Eight ways to see it.</h2>
-          <button class="clip-button" type="button" popovertarget="eight-maps" popovertargetaction="hide" autofocus>Close</button>
-        </div>
-        <p>In the app, tap the map&rsquo;s name to switch.</p>
-        <ul>
-        <li><svg class="ci" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M16 18.5L20 10"/><circle cx="16" cy="19.5" r="1.6"/><path d="M8.5 19h1.5M22 19h1.5M10.5 11l1 1"/></svg>
-          <h3>Pressure</h3><p>Falling, steady or rising over 24 hours.</p>
-          <svg class="scale" viewBox="0 0 110 6" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="10.2" height="6" fill="#DA9ECB"/><rect x="10" width="10.2" height="6" fill="#B171A9"/><rect x="20" width="10.2" height="6" fill="#824F87"/><rect x="30" width="10.2" height="6" fill="#573767"/><rect x="40" width="10.2" height="6" fill="#362A4E"/><rect x="50" width="10.2" height="6" fill="#181E31"/><rect x="60" width="10.2" height="6" fill="#1B314B"/><rect x="70" width="10.2" height="6" fill="#224365"/><rect x="80" width="10.2" height="6" fill="#316591"/><rect x="90" width="10.2" height="6" fill="#4F89B6"/><rect x="100" width="10.2" height="6" fill="#73A8CF"/></svg>
-          <p class="ends"><span>Falling</span><span>Steady</span><span>Rising</span></p></li>
-        <li><svg class="ci" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c5 6.5 8 10.5 8 15a8 8 0 0 1-16 0c0-4.5 3-8.5 8-15z"/><path d="M12.5 20a3.5 3.5 0 0 0 3 3.5"/></svg>
-          <h3>Rain</h3><p>Rain and snow, from light to heavy.</p>
-          <svg class="scale" viewBox="0 0 110 6" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="10.2" height="6" fill="#3D70A2"/><rect x="10" width="10.2" height="6" fill="#396EAD"/><rect x="20" width="10.2" height="6" fill="#2F62BD"/><rect x="30" width="10.2" height="6" fill="#3F57BC"/><rect x="40" width="10.2" height="6" fill="#5547BB"/><rect x="50" width="10.2" height="6" fill="#764FBA"/><rect x="60" width="10.2" height="6" fill="#9D58B8"/><rect x="70" width="10.2" height="6" fill="#BF8490"/><rect x="80" width="10.2" height="6" fill="#E9BB5E"/><rect x="90" width="10.2" height="6" fill="#F2D187"/><rect x="100" width="10.2" height="6" fill="#FFF0C0"/></svg>
-          <p class="ends"><span>Light</span><span>Heavy</span></p></li>
-        <li><svg class="ci" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 12h15.5a4 4 0 1 0-4-4M3 17h21a3.7 3.7 0 1 1-3.7 3.7M3 22h10a3 3 0 1 1-3 3"/></svg>
-          <h3>Wind</h3><p>How hard it blows, and which way.</p>
-          <svg class="scale" viewBox="0 0 110 6" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="10.2" height="6" fill="#141D33"/><rect x="10" width="10.2" height="6" fill="#172A4A"/><rect x="20" width="10.2" height="6" fill="#1C3A64"/><rect x="30" width="10.2" height="6" fill="#214D7F"/><rect x="40" width="10.2" height="6" fill="#275F95"/><rect x="50" width="10.2" height="6" fill="#3171A9"/><rect x="60" width="10.2" height="6" fill="#4083B7"/><rect x="70" width="10.2" height="6" fill="#5095C5"/><rect x="80" width="10.2" height="6" fill="#69A8D2"/><rect x="90" width="10.2" height="6" fill="#85BCDE"/><rect x="100" width="10.2" height="6" fill="#A1D0EA"/></svg>
-          <p class="ends"><span>0</span><span>35</span><span>70 mph</span></p></li>
-        <li><svg class="ci" viewBox="0 0 32 32" aria-hidden="true"><path d="M13 18.5V7a3 3 0 0 1 6 0v11.5a5.5 5.5 0 1 1-6 0z"/><path d="M16 12v9"/><circle cx="16" cy="23" r="2"/></svg>
-          <h3>Temp</h3><p>Where it is cold and where it is warm.</p>
-          <svg class="scale" viewBox="0 0 110 6" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="10.2" height="6" fill="#474A9C"/><rect x="10" width="10.2" height="6" fill="#3E52A3"/><rect x="20" width="10.2" height="6" fill="#385FAB"/><rect x="30" width="10.2" height="6" fill="#3777B2"/><rect x="40" width="10.2" height="6" fill="#3E8CAC"/><rect x="50" width="10.2" height="6" fill="#559E98"/><rect x="60" width="10.2" height="6" fill="#93A875"/><rect x="70" width="10.2" height="6" fill="#CBAE5B"/><rect x="80" width="10.2" height="6" fill="#D1934B"/><rect x="90" width="10.2" height="6" fill="#C87442"/><rect x="100" width="10.2" height="6" fill="#BA533A"/></svg>
-          <p class="ends"><span>0&deg;</span><span>47&deg;</span><span>95&deg;F</span></p></li>
-        <li><svg class="ci" viewBox="0 0 32 32" aria-hidden="true"><path stroke-width="2.8" d="M8 8h.01M16 6h.01M24 8h.01M6 16h.01M12 13h.01M20 13h.01M26 16h.01M12 19h.01M20 19h.01M16 16h.01M8 24h.01M16 26h.01M24 24h.01"/></svg>
-          <h3>Air</h3><p>Air quality, from clear to hazy.</p>
-          <svg class="scale" viewBox="0 0 110 6" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="10.2" height="6" fill="#101522"/><rect x="10" width="10.2" height="6" fill="#31333A"/><rect x="20" width="10.2" height="6" fill="#565351"/><rect x="30" width="10.2" height="6" fill="#6C645A"/><rect x="40" width="10.2" height="6" fill="#84715A"/><rect x="50" width="10.2" height="6" fill="#947550"/><rect x="60" width="10.2" height="6" fill="#8D6741"/><rect x="70" width="10.2" height="6" fill="#805732"/><rect x="80" width="10.2" height="6" fill="#704624"/><rect x="90" width="10.2" height="6" fill="#593419"/><rect x="100" width="10.2" height="6" fill="#442510"/></svg>
-          <p class="ends"><span>0</span><span>100</span><span>225+ AQI</span></p></li>
-        <li><svg class="ci" viewBox="0 0 32 32" aria-hidden="true"><path d="M9.5 24a5.5 5.5 0 0 1-.6-10.97A7.5 7.5 0 0 1 23.2 13.6 5.3 5.3 0 0 1 23 24z"/></svg>
-          <h3>Clouds</h3><p>How much of the sky is covered.</p>
-          <svg class="scale" viewBox="0 0 110 6" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="10.2" height="6" fill="#101522"/><rect x="10" width="10.2" height="6" fill="#181D2A"/><rect x="20" width="10.2" height="6" fill="#262B38"/><rect x="30" width="10.2" height="6" fill="#383D4A"/><rect x="40" width="10.2" height="6" fill="#4E535F"/><rect x="50" width="10.2" height="6" fill="#646975"/><rect x="60" width="10.2" height="6" fill="#7B808B"/><rect x="70" width="10.2" height="6" fill="#8E939D"/><rect x="80" width="10.2" height="6" fill="#A2A6AF"/><rect x="90" width="10.2" height="6" fill="#B6BAC1"/><rect x="100" width="10.2" height="6" fill="#CBCDD3"/></svg>
-          <p class="ends"><span>Clear</span><span>Overcast</span></p></li>
-        <li><svg class="ci" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10c3-2.5 6-2.5 9 0s6 2.5 9 0M3 17c2.5-2 5-2 7.5-.5M3 24c2.5-2 5-2 7.5-.5"/><path d="M21 14c3 4 5 6.5 5 9a5 5 0 0 1-10 0c0-2.5 2-5 5-9z"/></svg>
-          <h3>Humidity</h3><p>How damp the air is.</p>
-          <svg class="scale" viewBox="0 0 110 6" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="10.2" height="6" fill="#D2D4DA"/><rect x="10" width="10.2" height="6" fill="#D2D4DA"/><rect x="20" width="10.2" height="6" fill="#D2D4DA"/><rect x="30" width="10.2" height="6" fill="#B8C4D3"/><rect x="40" width="10.2" height="6" fill="#9FB4CD"/><rect x="50" width="10.2" height="6" fill="#819FC3"/><rect x="60" width="10.2" height="6" fill="#6086B6"/><rect x="70" width="10.2" height="6" fill="#456EA4"/><rect x="80" width="10.2" height="6" fill="#30578F"/><rect x="90" width="10.2" height="6" fill="#224278"/><rect x="100" width="10.2" height="6" fill="#192F5E"/></svg>
-          <p class="ends"><span>0%</span><span>50%</span><span>100%</span></p></li>
-        <li><svg class="ci" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5.5"/><path d="M16 3.5v3M16 25.5v3M3.5 16h3M25.5 16h3M7.2 7.2l2.1 2.1M22.7 22.7l2.1 2.1M24.8 7.2l-2.1 2.1M9.3 22.7l-2.1 2.1"/></svg>
-          <h3>UV</h3><p>How strong the sun is.</p>
-          <svg class="scale" viewBox="0 0 110 6" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="10.2" height="6" fill="#252D49"/><rect x="10" width="10.2" height="6" fill="#35365E"/><rect x="20" width="10.2" height="6" fill="#484278"/><rect x="30" width="10.2" height="6" fill="#5F4B8E"/><rect x="40" width="10.2" height="6" fill="#774F9D"/><rect x="50" width="10.2" height="6" fill="#9253AD"/><rect x="60" width="10.2" height="6" fill="#A968BD"/><rect x="70" width="10.2" height="6" fill="#BE80CC"/><rect x="80" width="10.2" height="6" fill="#D19BD9"/><rect x="90" width="10.2" height="6" fill="#E4B8E6"/><rect x="100" width="10.2" height="6" fill="#E7BDE8"/></svg>
-          <p class="ends"><span>0</span><span>6</span><span>12+</span></p></li>
-        </ul>
-      </div>
+        <figure class="menu-shot">
+          <img src="../assets/clips/map-menu.webp" width="1040" height="801" loading="lazy" decoding="async" alt="The app&rsquo;s map menu, each map with its own color bar: pressure, rain, wind, temperature, air, clouds, humidity and UV.">
+          <figcaption>That&rsquo;s four of the app&rsquo;s eight weather maps. Tap the map&rsquo;s name to open this menu, pick one, then press play to see the next two days.</figcaption>
+        </figure>
       </div>
       <figure class="clip-box">
         <video class="clip" data-name="Weather map" src="../assets/clips/storm-maps.mp4" poster="../assets/clips/storm-maps.jpg" width="660" height="1434" controls muted playsinline preload="none" aria-label="Recording of the weather map playing one storm over San Francisco, from early Tuesday to midnight on Wednesday. Clouds cover the coast, then the same hours carry on as wind, then as heavy rain coming ashore, then as pressure that falls and starts to rise. Last, the menu opens with all eight maps: pressure, rain, wind, temperature, air, clouds, humidity and UV."></video>

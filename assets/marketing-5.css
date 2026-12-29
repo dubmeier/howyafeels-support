@@ -1,0 +1,200 @@
+/* How Ya Feels? marketing home page (direction B, "Feel it coming", Dec 2026).
+   Builds on site.css (fonts, palette, footer). The page is a night sky in light and dark mode alike:
+   the brand story is the sun coming up over the horizon. Every text color below is checked
+   against the darkest background it sits on (ratios in comments). No scripts, no outside hosts. */
+
+.mk { --mk-bg: #05050D; --mk-panel: #141F38; --mk-ink: #F2EBD9; --mk-soft: #C9D3E0; --mk-muted: #B9B2A2;
+      --mk-rule: #26304A; background: var(--mk-bg); color: var(--mk-ink); color-scheme: dark; }
+.mk a { color: var(--orange); }                 /* 8.4:1 on night, 6.7:1 on navy */
+.mk a:hover { color: var(--gold); }
+.mk h1, .mk h2, .mk h3 { color: var(--mk-ink); }
+
+/* Skip link for keyboard users. */
+.skip { position: absolute; left: -999px; top: 0.5rem; background: var(--gold); color: var(--night) !important;
+        padding: 0.5rem 1rem; border-radius: 8px; z-index: 10; font-weight: 700; }
+.skip:focus { left: 0.5rem; }
+
+/* Top bar */
+.mk-nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+          max-width: 1180px; margin: 0 auto; padding: 1rem 1.25rem; }
+.mk-nav .logo { width: 150px; height: auto; display: block; }
+.mk-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0; padding: 0; font-size: 0.95rem; }
+.mk-nav ul a { color: var(--mk-ink); text-decoration: none; display: inline-block; padding: 0.6rem 0; }
+.mk-nav ul a:hover { color: var(--gold); text-decoration: underline; }
+
+/* Hero: night to sunset, the sun resting on a square-cut horizon line. */
+.hero { position: relative; overflow: hidden; text-align: center;
+        background: linear-gradient(180deg, #05050D 0%, #141F38 42%, #5A2F3E 74%, #C9472E 100%);
+        padding: 2.5rem 1.25rem 0; }
+.hero h1 { font-size: clamp(3rem, 10vw, 8rem); line-height: 1; margin: 0.5rem 0 1.25rem; letter-spacing: 0; }
+.hero .lede { font-size: clamp(1.1rem, 2.2vw, 1.45rem); max-width: 40rem; margin: 0 auto; color: var(--mk-soft); } /* 11.6:1 on navy */
+.soon { display: inline-block; margin: 1.75rem 0 0; padding: 0.85rem 1.5rem; border-radius: 14px; min-height: 44px;
+        background: var(--gold); color: var(--night); font-weight: 700; }               /* 12.9:1 */
+.soon-note { display: block; margin-top: 0.6rem; font-size: 0.95rem; color: var(--mk-soft); }
+
+.notice { display: flex; gap: 0.85rem; align-items: flex-start; text-align: left; max-width: 30rem;
+          margin: 2.5rem auto 0; padding: 0.95rem 1.1rem; border-radius: 22px;
+          background: rgba(5, 5, 13, 0.55); border: 1px solid rgba(242, 235, 217, 0.28);
+          backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.notice .icon { flex: none; width: 2.5rem; height: 2.5rem; border-radius: 10px; object-fit: cover; }
+.notice p { margin: 0; font-size: 1rem; line-height: 1.4; }
+.notice .who { display: flex; justify-content: space-between; gap: 1rem; font-weight: 700; }
+.notice .when { font-weight: 400; color: var(--mk-soft); font-size: 0.85rem; }
+
+/* The scene is exactly sun + horizon tall and clips, so the sun can start fully below the horizon
+   and rise until the whole half-disc shows. Sun height = width / 2 = clamp(140px, 26vw, 260px). */
+.horizon-scene { position: relative; height: calc(clamp(280px, 52vw, 520px) / 2 + 8px); margin-top: 2rem; overflow: hidden; }
+.horizon-scene .sun { position: absolute; left: 50%; bottom: 8px; width: clamp(280px, 52vw, 520px); aspect-ratio: 2 / 1;
+                      transform: translateX(-50%); border-radius: 999px 999px 0 0;
+                      background: linear-gradient(180deg, var(--gold), var(--coral)); }
+.horizon-scene .line { position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: var(--steel); }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Starts fully hidden under the horizon (100% of its own height down) and rises to the full half-disc. */
+  .horizon-scene .sun { animation: rise 2.2s cubic-bezier(.25, .6, .25, 1) 0.2s both; }
+  @keyframes rise { from { transform: translate(-50%, 100%); } to { transform: translate(-50%, 0); } }
+}
+
+/* Sections */
+.mk main { max-width: 1180px; padding: 0 1.25rem; }
+.mk section { padding: clamp(3rem, 7vw, 5.5rem) 0 0; }
+.mk h2 { font-size: clamp(2rem, 4.5vw, 3.25rem); margin: 0 0 0.75rem; }
+.mk .intro { color: var(--mk-soft); font-size: 1.15rem; max-width: 44rem; margin: 0 0 2rem; }
+.center { text-align: center; }
+.center .intro { margin-left: auto; margin-right: auto; }
+
+.steps { text-align: left; list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem;
+         grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.steps li { border-top: 4px solid var(--steel); padding-top: 1rem; }
+.steps li:nth-child(1) { border-color: var(--gold); }
+.steps li:nth-child(2) { border-color: var(--orange); }
+.steps li:nth-child(3) { border-color: var(--coral); }
+.steps h3 { font-size: 1.5rem; margin: 0 0 0.35rem; }
+.steps p { margin: 0; color: var(--mk-muted); }                                        /* 9.3:1 */
+
+.panel { background: var(--mk-panel); border-radius: 28px; padding: clamp(1.5rem, 4vw, 3.5rem);
+         display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); align-items: center; }
+.panel h2 { margin-top: 0; }
+.panel p { color: var(--mk-soft); margin: 0 0 1rem; }
+
+/* Clips of the real app. A plain screen with rounded corners: Apple's rules allow no drawn phone. */
+.clip-box { margin: 0 auto; width: min(100%, 300px); text-align: center; }
+.clip { display: block; width: 100%; height: auto; border-radius: 36px; background: var(--night);
+        border: 1px solid var(--mk-rule); }
+.clip-button { min-height: 44px; min-width: 8rem; margin-top: 0.9rem; padding: 0.5rem 1.1rem; border-radius: 12px;
+               border: 1px solid var(--steel); background: transparent; color: var(--mk-ink); font: inherit;
+               font-weight: 700; cursor: pointer; }
+.clip-button:hover { border-color: var(--gold); color: var(--gold); }
+.clip-button:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.watch { margin: 1rem 0 0; font-weight: 700; }
+.watch a { display: inline-block; padding: 0.6rem 0; }
+
+/* The tour page: words beside each clip, swapping sides on wide screens. */
+.tour .top { padding-top: clamp(1.5rem, 4vw, 3rem); }
+.tour h1 { font-size: clamp(2.75rem, 9vw, 6.5rem); line-height: 1; margin: 0 0 1.25rem; }
+.tour .top .intro { margin-bottom: 0; }
+.tour-step { display: grid; gap: 2rem; align-items: center; }
+.tour-step p { color: var(--mk-soft); font-size: 1.15rem; max-width: 32rem; margin: 0 0 1rem; }
+@media (min-width: 760px) {
+  .tour-step { grid-template-columns: 1fr 1fr; gap: 4rem; }
+  .tour-step:nth-of-type(odd) > div { order: 2; }
+}
+
+/* Conditions grid: each links to its research page on the support side. */
+.conds-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem;
+              grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.conds-grid a { display: grid; grid-template-columns: 2.6rem 1fr; grid-template-rows: auto 1fr; column-gap: 0.85rem; align-items: start; height: 100%; box-sizing: border-box; padding: 1rem 1.1rem; border-radius: 16px;
+                background: var(--mk-panel); border: 1px solid var(--mk-rule); text-decoration: none; color: var(--mk-ink); }
+.conds-grid a:hover, .conds-grid a:focus-visible { border-color: var(--orange); }
+.conds-grid strong { display: block; font-size: 1.1rem; color: var(--gold); }            /* 9.6:1 on navy */
+.conds-grid span { display: block; margin-top: 0.25rem; font-size: 0.95rem; color: var(--mk-soft); }
+.fine { font-size: 0.95rem; color: var(--mk-muted); margin-top: 1.25rem; }
+
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; font-size: 1.15rem; }
+.checks li::before { content: "\2713"; color: var(--gold); font-weight: 700; margin-right: 0.6rem; }
+
+.card-demo { max-width: 22rem; margin: 0 auto; padding: 1.5rem; border-radius: 22px;
+             background: linear-gradient(180deg, #141F38, #05050D); border: 1px solid var(--mk-rule); }
+.card-demo .kicker { font-size: 1rem; font-weight: 700; color: var(--gold); margin: 0; }
+.card-demo .big { font-family: "Source Sans 3", -apple-system, sans-serif; font-weight: 900; font-size: 1.8rem; line-height: 1.1; margin: 0.5rem 0; }
+.card-demo p { color: var(--mk-soft); margin: 0; }
+
+.faq { max-width: 48rem; }
+.faq details { border-top: 1px solid var(--mk-rule); padding: 0.9rem 0; }
+.faq details:last-child { border-bottom: 1px solid var(--mk-rule); }
+.faq summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; min-height: 44px; display: flex; align-items: center; }
+.faq summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; border-radius: 4px; }
+.faq details p { color: var(--mk-soft); margin: 0.5rem 0 0.25rem; }
+
+.closing { padding-bottom: 1rem; }
+.closing h2 { font-size: clamp(2.5rem, 7vw, 5rem); }
+
+.mk footer { max-width: 1180px; border-top: 1px solid var(--mk-rule); padding-top: 2rem; margin-top: 4rem; color: var(--mk-muted); }
+.mk footer a { color: var(--mk-muted); }
+.mk footer a:hover { color: var(--gold); }
+
+@media print {
+  .mk, .hero { background: #fff; color: #000; }
+  .horizon-scene, .notice, .skip { display: none; }
+}
+
+.faq summary::after { content: "+"; margin-left: auto; padding-left: 1rem; color: var(--gold); font-size: 1.4rem; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq summary::-webkit-details-marker { display: none; }
+
+@media (max-width: 600px) {
+  .mk-nav { justify-content: center; }
+  .mk-nav .logo { width: 130px; }
+  .mk-nav ul { justify-content: center; gap: 0 1rem; font-size: 0.9rem; }
+}
+
+/* Condition icons: white line drawings from the sprite at the top of the page. */
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.ci { grid-row: span 2; width: 2.6rem; height: 2.6rem; fill: none; stroke: #FFFFFF; stroke-width: 1.7;
+      stroke-linecap: round; stroke-linejoin: round; }
+.conds-grid strong, .conds-grid span { grid-column: 2; }
+@media (prefers-reduced-motion: no-preference) {
+  .ci { transition: transform .25s cubic-bezier(.3, 1.6, .5, 1); }
+  .conds-grid a:hover .ci, .conds-grid a:focus-visible .ci { transform: rotate(-10deg) scale(1.15); }
+}
+
+/* The science page: findings with their source under each. */
+.science .top { padding-top: clamp(2rem, 5vw, 3.5rem); }
+.science h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.02; max-width: 16ch; margin: 0 0 1.25rem; }
+.findings { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 2rem 2.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.findings li { border-top: 4px solid var(--steel); padding-top: 1rem; margin: 0; }
+.findings .fig { font-family: "Source Sans 3", -apple-system, sans-serif; font-weight: 900; font-size: 2.75rem; line-height: 1;
+                 color: var(--gold); margin: 0; }
+.findings h3 { font-size: 1.25rem; margin: 0.35rem 0 0.5rem; }
+.findings p { margin: 0 0 0.6rem; color: var(--mk-soft); }
+.findings .cite { font-size: 0.95rem; }
+.science .panel { align-items: start; }
+.science .panel h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); }
+
+/* The story page: one column of large, easy reading under the same sunrise as the home page. */
+.story-hero { padding-top: 0; }
+.story-hero h1 { font-size: clamp(2.75rem, 8vw, 6rem); max-width: 14ch; margin: 2.5rem auto 1.25rem; }
+.story section { max-width: 44rem; margin: 0 auto; }
+.story section:has(.panel), .story .closing { max-width: none; }
+.story section > p { font-size: 1.3rem; line-height: 1.6; margin: 0 0 1.1rem; }
+.story section > .big { font-family: "Source Sans 3", -apple-system, sans-serif; font-weight: 900; color: var(--gold);
+                        font-size: clamp(1.75rem, 4vw, 2.5rem); line-height: 1.15; margin: 1.75rem 0 1rem; }   /* 13:1 */
+.story section > .fine { font-size: 1.05rem; }
+.story section > .signed { font-weight: 700; }
+.story .domain { display: inline-block; font-weight: 700; padding: 0.7rem 1.5rem; margin-top: 0.5rem; border-radius: 999px;
+                 background: var(--mk-panel); border: 1px solid var(--steel); }
+.story section > .soon { font-size: 1.0625rem; margin-top: 1.75rem; }
+.story section.photo { max-width: 860px; padding-top: clamp(2rem, 5vw, 3.5rem); }
+.us { margin: 0; text-align: center; }
+.us img { display: block; width: 100%; height: auto; border-radius: 22px; }
+.us figcaption { margin-top: 0.8rem; font-size: 1.05rem; color: var(--mk-soft); }
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; max-width: 36rem; margin: 2rem 0; }
+.shots figure { margin: 0; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--steel); }
+.shots figcaption { margin-top: 0.6rem; font-size: 1rem; line-height: 1.4; color: var(--mk-soft); }
+
+/* The tour page's picture of the app's map menu, under the words, with its caption beneath. */
+.menu-shot { margin: 1.5rem 0 0; max-width: 30rem; }
+.menu-shot img { display: block; width: 100%; height: auto; box-sizing: border-box; border-radius: 22px; border: 1px solid var(--steel); }
+.menu-shot figcaption { margin-top: 0.9rem; font-size: 1.15rem; color: var(--mk-soft); }
