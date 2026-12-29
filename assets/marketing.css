@@ -193,3 +193,30 @@
 .shots figure { margin: 0; }
 .shots img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--steel); }
 .shots figcaption { margin-top: 0.6rem; font-size: 1rem; line-height: 1.4; color: var(--mk-soft); }
+
+/* The tour page's pop-up of all eight weather maps. The browser opens and closes it (popover), so it
+   needs no script; Esc and a tap outside close it too. The bars are the app's own map colors. */
+.eight-open { background: none; border: 0; padding: 0.6rem 0; min-height: 44px; font: inherit; font-size: 1.15rem;
+              font-weight: 700; color: var(--orange); text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
+.eight-open:hover { color: var(--gold); }
+.eight-open:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; border-radius: 4px; }
+.eight { box-sizing: border-box; background: var(--mk-panel); color: var(--mk-ink); border: 1px solid var(--steel);
+         border-radius: 28px; padding: 0 clamp(1.25rem, 4vw, 2.25rem) clamp(1.25rem, 4vw, 2.25rem); }
+.eight[popover] { width: min(46rem, calc(100vw - 2rem)); max-height: calc(100vh - 2rem); max-height: calc(100dvh - 2rem);
+                  margin: auto; overflow: auto; overscroll-behavior: contain; }
+.eight::backdrop { background: rgba(5, 5, 13, 0.75); }
+.eight-head { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+              padding: clamp(1rem, 3vw, 1.75rem) 0 0.75rem; background: var(--mk-panel); }
+.eight-head .clip-button { margin: 0; min-width: 0; flex: none; }
+.eight h2 { font-size: clamp(1.5rem, 4vw, 2.4rem); line-height: 1.1; margin: 0; text-wrap: balance; }
+.eight ul { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; gap: 1.4rem 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
+.eight li { display: grid; grid-template-columns: 2.6rem 1fr; column-gap: 0.85rem; margin: 0; }
+.eight h3 { font-size: 1.2rem; margin: 0; color: var(--gold); }
+.eight li p { font-size: 1rem; margin: 0; }
+.eight .scale { grid-column: 1 / -1; display: block; width: 100%; height: 10px; margin-top: 0.6rem; box-sizing: border-box;
+                border: 1px solid var(--mk-soft); }
+.eight .ends { grid-column: 1 / -1; display: flex; justify-content: space-between; margin-top: 0.25rem; font-size: 0.95rem; }
+@supports not selector(:popover-open) {   /* older browsers: the list simply stands on the page */
+  .eight-open, .eight .clip-button { display: none; }
+}
