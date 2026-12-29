@@ -7,6 +7,7 @@ It is for joint pain and arthritis, migraines and headaches, back and neck pain,
 ## The app
 
 - [Home](https://www.howyafeels.com/): what the app does and who it is for
+- [See the app](https://www.howyafeels.com/tour/): short clips of the real app at work
 - [Help](https://www.howyafeels.com/help/): support home, getting the app, research by condition
 - [Support](https://www.howyafeels.com/support/): frequently asked questions and contact
 - [Privacy policy](https://www.howyafeels.com/privacy/): what stays on the phone, what leaves and why
