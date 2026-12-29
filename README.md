@@ -4,6 +4,7 @@ Public-facing support and privacy page for How Ya Feels? app
 ## Layout
 
 - `/` is the marketing home page (`index.html`, styles in `assets/marketing.css`). It links to the support side.
+- `/tour/` shows short clips of the real app (`assets/clips/`, played by `assets/clips.js`). It belongs to the marketing side. The clips are cut from screen recordings, with sound and file details removed. This repo is public, so never add a raw recording. Per Apple's marketing rules: a plain screen with no drawn phone around it, and the words "Sequences shortened".
 - `/science/` is the customer-facing selection of weather and pain research. It belongs to the marketing side. Its sources come from the private library in dubmeier/howyafeels (`docs/research/library/`), which has a check that the two match.
 - `/story/` is how the app came to be, from Dave and Jess. It belongs to the marketing side. Its approved wording and rules are in `AGENTS.md`.
 - `/help/` is the support home. Support, privacy, weather and get-the-app pages link "Home" to `/help/`, never to `/`: the support side does not link to marketing (decision 2026-12-19).

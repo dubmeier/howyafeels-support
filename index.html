@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/marketing.css">
+<link rel="stylesheet" href="assets/marketing.css?v=3">
+<script src="assets/clips.js" defer></script>
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#05050D">
@@ -87,6 +88,7 @@
     <img class="logo" src="assets/logo.svg" alt="How Ya Feels?" width="150" height="63">
     <ul>
       <li><a href="#how">How it works</a></li>
+      <li><a href="tour/">See the app</a></li>
       <li><a href="#conditions">What it's for</a></li>
       <li><a href="science/">The science</a></li>
       <li><a href="story/">Our story</a></li>
@@ -99,6 +101,7 @@
   <p class="lede">Your body already reads the weather. How Ya Feels? turns that hunch into a heads-up, on your phone, for your eyes only.</p>
   <p class="soon">Coming soon to iPhone and iPad</p>
   <span class="soon-note">Free. No sign-up. No ads.</span>
+  <p class="watch"><a href="tour/">See the app at work</a></p>
   <!-- At launch: replace the two lines above with the App Store badge linking to the listing. -->
 
   <div class="notice" role="img" aria-label="Example heads-up on a lock screen: Heads up for around 4 PM. Pressure's falling fast, like your last rough days.">
@@ -130,14 +133,12 @@
         <h2>Not a pressure index. Your pattern.</h2>
         <p>A pressure dial reads the same for everyone. How Ya Feels? looks at your own logs and learns which weather goes with your rough days.</p>
         <p>Move the long walk. Do the errands early. A few days' outlook shows how much the coming weather looks like your logged days.</p>
+        <p><a href="tour/">See more of the app</a></p>
+        <p class="fine">Real app. Sequences shortened.</p>
       </div>
-      <ul class="outlook" aria-label="Drawing of a five-day outlook, with Wednesday looking most like your rough days">
-        <li><span class="h30"></span>Mon</li>
-        <li><span class="h45"></span>Tue</li>
-        <li class="hot"><span class="h88"></span>Wed</li>
-        <li class="warm"><span class="h62"></span>Thu</li>
-        <li><span class="h25"></span>Fri</li>
-      </ul>
+      <figure class="clip-box">
+        <video class="clip" data-name="Slide to look ahead" src="assets/clips/slide-ahead.mp4" poster="assets/clips/slide-ahead.jpg" width="660" height="1434" controls muted playsinline preload="none" aria-label="Recording of the Feels tab. A finger slides along the day: Calm in the morning, Touchy from 9:00 AM, Flare-up at 2:00 PM. The sky behind changes with the hour."></video>
+      </figure>
     </div>
   </section>
 

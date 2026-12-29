@@ -77,15 +77,28 @@
 .panel h2 { margin-top: 0; }
 .panel p { color: var(--mk-soft); margin: 0 0 1rem; }
 
-/* Outlook bars, a drawing of the few-days outlook (not data). */
-.outlook { display: flex; gap: 0.6rem; align-items: flex-end; height: 200px; margin: 0; padding: 0; list-style: none; }
-.outlook li { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 0.4rem; height: 100%;
-              font-size: 0.85rem; color: var(--mk-muted); }
-.outlook span { display: block; width: 100%; border-radius: 8px 8px 0 0; background: var(--steel); }
-.outlook .h30 { height: 30%; } .outlook .h45 { height: 45%; } .outlook .h88 { height: 88%; }
-.outlook .h62 { height: 62%; } .outlook .h25 { height: 25%; }
-.outlook .warm span { background: var(--orange); }
-.outlook .hot span { background: var(--coral); }
+/* Clips of the real app. A plain screen with rounded corners: Apple's rules allow no drawn phone. */
+.clip-box { margin: 0 auto; width: min(100%, 300px); text-align: center; }
+.clip { display: block; width: 100%; height: auto; border-radius: 36px; background: var(--night);
+        border: 1px solid var(--mk-rule); }
+.clip-button { min-height: 44px; min-width: 8rem; margin-top: 0.9rem; padding: 0.5rem 1.1rem; border-radius: 12px;
+               border: 1px solid var(--steel); background: transparent; color: var(--mk-ink); font: inherit;
+               font-weight: 700; cursor: pointer; }
+.clip-button:hover { border-color: var(--gold); color: var(--gold); }
+.clip-button:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.watch { margin: 1rem 0 0; font-weight: 700; }
+.watch a { display: inline-block; padding: 0.6rem 0; }
+
+/* The tour page: words beside each clip, swapping sides on wide screens. */
+.tour .top { padding-top: clamp(1.5rem, 4vw, 3rem); }
+.tour h1 { font-size: clamp(2.75rem, 9vw, 6.5rem); line-height: 1; margin: 0 0 1.25rem; }
+.tour .top .intro { margin-bottom: 0; }
+.tour-step { display: grid; gap: 2rem; align-items: center; }
+.tour-step p { color: var(--mk-soft); font-size: 1.15rem; max-width: 32rem; margin: 0 0 1rem; }
+@media (min-width: 760px) {
+  .tour-step { grid-template-columns: 1fr 1fr; gap: 4rem; }
+  .tour-step:nth-of-type(odd) > div { order: 2; }
+}
 
 /* Conditions grid: each links to its research page on the support side. */
 .conds-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem;
