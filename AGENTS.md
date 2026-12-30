@@ -6,7 +6,7 @@ The public website of How Ya Feels? (https://www.howyafeels.com). Read `README.m
 
 Why this app exists. This is the refined version of Dave's draft (2026-12-28), told by both of them, Dave and Jess, as Dave asked. Reuse it as it stands, and don't add to it.
 
-> We're Jessica Talisman and Dave Weinstein, married, and partners in life. How Ya Feels? was Jess's idea. Dave built it as an act of love.
+> We're Jess and Dave, married, and partners in life. How Ya Feels? was Jess's idea. Dave built it as an act of love.
 >
 > Jess has severe arthritis. It's so severe that three of her fingers have been fused. And she definitely feels the weather in them. So she dreamed up How Ya Feels? She even bought the domain.
 >
@@ -30,6 +30,7 @@ Why this app exists. This is the refined version of Dave's draft (2026-12-28), t
 
 ### When you tell the story
 
+- First names only, "Dave and Jess", in everything we put out: website, app, store listing, posts, videos, outreach (Dave, 2026-12-30). No last names in page titles, descriptions, `llms.txt` or image text either.
 - "For Jess, it sure did" is one person's experience. Keep "Jess is one person, and this is our story, not a study" near it, and never turn it into a promise for others.
 - Never write "we never see your logs" without "unless you choose to share them". People can turn on Help improve forecasts in Settings, which sends us an encrypted copy.
 - Say no more about Jess's health than the text above. Ask Dave before using a quote from Jess, a new detail or any photo other than the wedding photo Dave chose for the story page (`assets/dave-and-jess.jpg` in the website repository). Remove a photo's location data before it goes online.
